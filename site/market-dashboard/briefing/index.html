@@ -1,0 +1,3923 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Plateforme open software de trading algorithmique des marchés financiers, stratégies de trading, outils d'analyse technique et ressources pour les traders.">
+      
+      
+        <meta name="author" content="SoDevLog">
+      
+      
+        <link rel="canonical" href="https://trading-in-python.sodevlog.com/market-dashboard/briefing/">
+      
+      
+        <link rel="prev" href="../introduction/">
+      
+      
+        <link rel="next" href="../../strategies/">
+      
+      
+      <link rel="icon" href="../../images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.23">
+    
+    
+      
+        <title>Briefing - TradingInPython - Plateforme de trading pour l'analyse technique</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.84d31ad4.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/timeago.css">
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+      <link rel="stylesheet" href="../../css/glightbox.min.css">
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="../../css/summary.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Briefing - TradingInPython - Plateforme de trading pour l&#39;analyse technique">
+<meta property="og:site_name" content="TradingInPython - Plateforme de trading pour l&#39;analyse technique">
+
+
+<meta property="og:description" content="Plateforme open software de trading algorithmique des marchés financiers, stratégies de trading, outils d&#39;analyse technique et ressources pour les traders.">
+
+
+
+<meta property="og:url" content="https://trading-in-python.sodevlog.com/market-dashboard/briefing/">
+
+
+
+
+
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Briefing - TradingInPython - Plateforme de trading pour l&#39;analyse technique">
+
+
+<meta name="twitter:description" content="Plateforme open software de trading algorithmique des marchés financiers, stratégies de trading, outils d&#39;analyse technique et ressources pour les traders.">
+
+
+
+
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#comprendre-le-regime-de-marche-avant-de-prendre-position" class="md-skip">
+          Aller au contenu
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../.." title="TradingInPython - Plateforme de trading pour l&#39;analyse technique" class="md-header__button md-logo" aria-label="TradingInPython - Plateforme de trading pour l'analyse technique" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m16 11.78 4.24-7.33 1.73 1-5.23 9.05-6.51-3.75L5.46 19H22v2H2V3h2v14.54L9.5 8z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            TradingInPython - Plateforme de trading pour l'analyse technique
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Briefing
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Rechercher" placeholder="Rechercher" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Recherche">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Partager" aria-label="Partager" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Effacer" aria-label="Effacer" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initialisation de la recherche
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/SoDevLog/PyTrading/" title="Aller au dépôt" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    TradingInPython
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="TradingInPython - Plateforme de trading pour l&#39;analyse technique" class="md-nav__button md-logo" aria-label="TradingInPython - Plateforme de trading pour l'analyse technique" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m16 11.78 4.24-7.33 1.73 1-5.23 9.05-6.51-3.75L5.46 19H22v2H2V3h2v14.54L9.5 8z"/></svg>
+
+    </a>
+    TradingInPython - Plateforme de trading pour l'analyse technique
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/SoDevLog/PyTrading/" title="Aller au dépôt" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    TradingInPython
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Accueil
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tour-rapide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Tour rapide
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trading-routine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Routine de Trading
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../recuperation-des-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Récupération des données
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../voyage-dans-le-temps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Voyager dans le temps
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gestion-liste-actions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Importer des actions à trader
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Tableau de bord des marchés
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            Tableau de bord des marchés
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Introduction
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Briefing
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Briefing
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#comprendre-le-regime-de-marche-avant-de-prendre-position" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comprendre le régime de marché avant de prendre position
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-regime-de-marche-la-synthese-du-diagnostic" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le régime de marché : la synthèse du diagnostic
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le régime de marché : la synthèse du diagnostic">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#les-sept-regimes-possibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les sept régimes possibles
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#direction-que-font-reellement-les-grands-indices" class="md-nav__link">
+    <span class="md-ellipsis">
+      Direction : que font réellement les grands indices ?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Direction : que font réellement les grands indices ?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pourquoi-le-seuil-de-70-est-il-important" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pourquoi le seuil de 70 % est-il important ?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lire-les-informations-de-la-carte" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lire les informations de la carte
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#participation-combien-dactions-participent-reellement-au-mouvement" class="md-nav__link">
+    <span class="md-ellipsis">
+      Participation : combien d'actions participent réellement au mouvement ?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Participation : combien d&#39;actions participent réellement au mouvement ?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#le-pourcentage-de-titres-au-dessus-de-la-mm50" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le pourcentage de titres au-dessus de la MM50
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#le-pourcentage-de-titres-au-dessus-de-la-mm200" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le pourcentage de titres au-dessus de la MM200
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plus-hauts-et-plus-bas-sur-52-semaines" class="md-nav__link">
+    <span class="md-ellipsis">
+      Plus-hauts et plus-bas sur 52 semaines
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hausses-et-baisses-de-la-derniere-seance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Hausses et baisses de la dernière séance
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#equipondere-contre-pondere-rsp-spy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Équipondéré contre pondéré : RSP / SPY
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#petites-capitalisations-contre-grandes-capitalisations-iwm-spy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Petites capitalisations contre grandes capitalisations : IWM / SPY
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#comment-le-verdict-participation-est-il-calcule" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comment le verdict Participation est-il calculé ?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#risque-mesurer-la-tension-derriere-les-mouvements-de-prix" class="md-nav__link">
+    <span class="md-ellipsis">
+      Risque : mesurer la tension derrière les mouvements de prix
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Risque : mesurer la tension derrière les mouvements de prix">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#le-vix-le-thermometre-de-la-volatilite" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le VIX : le thermomètre de la volatilité
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vix-vix-3-mois-la-structure-a-terme" class="md-nav__link">
+    <span class="md-ellipsis">
+      VIX / VIX 3 mois : la structure à terme
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vvix-la-volatilite-de-la-volatilite" class="md-nav__link">
+    <span class="md-ellipsis">
+      VVIX : la volatilité de la volatilité
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#prime-de-variance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Prime de variance
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#le-credit-hyg-ief" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le crédit : HYG / IEF
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fear-greed-et-putcall" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fear &amp; Greed et Put/Call
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pourquoi-le-verdict-risque-peut-il-etre-different-du-vix" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pourquoi le verdict Risque peut-il être différent du VIX ?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#leadership-ou-va-reellement-largent" class="md-nav__link">
+    <span class="md-ellipsis">
+      Leadership : où va réellement l'argent ?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Leadership : où va réellement l&#39;argent ?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#les-secteurs-cycliques" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les secteurs cycliques
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-secteurs-defensifs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les secteurs défensifs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#le-classement-des-secteurs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le classement des secteurs
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#catalyseurs-surveiller-les-evenements-susceptibles-de-deplacer-les-marches" class="md-nav__link">
+    <span class="md-ellipsis">
+      Catalyseurs : surveiller les événements susceptibles de déplacer les marchés
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Catalyseurs : surveiller les événements susceptibles de déplacer les marchés">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#les-horaires-des-marches" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les horaires des marchés
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-evenements-des-sept-prochains-jours" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les événements des sept prochains jours
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#divergences-et-points-dattention-les-signaux-a-ne-pas-ignorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Divergences et points d'attention : les signaux à ne pas ignorer
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Divergences et points d&#39;attention : les signaux à ne pas ignorer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pourquoi-la-peur-extreme-merite-une-attention-particuliere" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pourquoi la peur extrême mérite une attention particulière ?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-calcul-du-regime-final-la-logique-decisionnelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le calcul du régime final : la logique décisionnelle
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le calcul du régime final : la logique décisionnelle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#une-decision-en-deux-temps" class="md-nav__link">
+    <span class="md-ellipsis">
+      Une décision en deux temps
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#arbre-de-decision-simplifie" class="md-nav__link">
+    <span class="md-ellipsis">
+      Arbre de décision simplifié
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#que-se-passe-t-il-lorsquune-donnee-est-indisponible" class="md-nav__link">
+    <span class="md-ellipsis">
+      Que se passe-t-il lorsqu'une donnée est indisponible ?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pourquoi-leadership-et-catalyseurs-ne-changent-ils-pas-le-regime" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pourquoi Leadership et Catalyseurs ne changent-ils pas le régime ?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#application-au-briefing-du-30-novembre-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      Application au Briefing du 30 novembre 2026
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-retenir" class="md-nav__link">
+    <span class="md-ellipsis">
+      À retenir
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exemple-de-lecture-que-nous-apprend-le-briefing-du-30-novembre-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      Exemple de lecture : que nous apprend le Briefing du 30 novembre 2026 ?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Exemple de lecture : que nous apprend le Briefing du 30 novembre 2026 ?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#direction-une-structure-encore-fragile" class="md-nav__link">
+    <span class="md-ellipsis">
+      Direction : une structure encore fragile
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#participation-une-amelioration-qui-reste-insuffisante" class="md-nav__link">
+    <span class="md-ellipsis">
+      Participation : une amélioration qui reste insuffisante
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#risque-une-detente-partielle-mais-pas-de-retour-au-calme" class="md-nav__link">
+    <span class="md-ellipsis">
+      Risque : une détente partielle, mais pas de retour au calme
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#leadership-les-investisseurs-privilegient-les-defensifs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Leadership : les investisseurs privilégient les défensifs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#catalyseurs-un-calendrier-charge" class="md-nav__link">
+    <span class="md-ellipsis">
+      Catalyseurs : un calendrier chargé
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pourquoi-le-regime-final-est-il-transition" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pourquoi le régime final est-il TRANSITION ?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comment-utiliser-le-briefing-dans-sa-routine-quotidienne" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comment utiliser le Briefing dans sa routine quotidienne ?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion-trader-le-marche-que-lon-a-pas-celui-que-lon-voudrait-avoir" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conclusion : trader le marché que l'on a, pas celui que l'on voudrait avoir
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Stratégies de Trading
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            Stratégies de Trading
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Vue d'ensemble
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/ichimoku-kinko-hyo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ichimoku & Deep Learning
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/moyennes-mobiles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Moyennes Mobiles
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/analyse-pression-volumique/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Analyse de la pression Volumique
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_5" id="__nav_8_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Bandes de Bollinger
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_5">
+            <span class="md-nav__icon md-icon"></span>
+            Bandes de Bollinger
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/bollinger-bands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Vue d'ensemble
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/bollinger-bands/bollinger-bands-ftma/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Bandes de Bollinger FTMA
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/bollinger-bands/bollinger-bands-ftma-trading/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Trader avec les FTMA Bolls
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/bollinger-bands/bollinger-bands-double/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Doubles Bandes de Bollinger
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/bollinger-bands/bollinger-bands-ftma-histogramme/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Bandes de Bollinger FTMA + histogramme
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/intraday-vwap-stoch/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Intraday VWAP + Stoch
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/stop-and-reverse-parabolic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Stop & Reverse Parabolic SAR
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/fractales-bill-williams/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Fractales de Bill Williams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/gator-alligator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Gator Alligator Bill Williams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/kalman-filter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Filtre de Kalman
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/prediction-keras-ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Prédiction IA (Keras/Tensorflow/JAX)
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/smart-money-concept/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Smart Money Concept ICT
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../screeners/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Création des Screeners
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../heatmap-screener/heatmaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Cartes de Chaleurs & Performances
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Monitorer les marchés financiers
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            Monitorer les marchés financiers
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../monitor-alerts/monitor-stock-market/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Moniteur d'alertes
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../monitor-alerts/alertes-trading-techniques/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Alertes Indicateurs Techniques
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../monitor-alerts/alertes-canal-graphique/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Alertes Canal Graphique
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../market-calendar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Calendrier des marchés financiers
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../portfolio-manager/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Gestionnaire de Portefeuilles
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14" >
+        
+          
+          <label class="md-nav__link" for="__nav_14" id="__nav_14_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Interpréteur de Scripts Python
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14">
+            <span class="md-nav__icon md-icon"></span>
+            Interpréteur de Scripts Python
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../script-interpreter/interface/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Comment utiliser l'interpréteur de scripts
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../script-interpreter/financial-analysis-scripts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Scripts d'analyse financière
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../back-testing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Backtesting
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_16" >
+        
+          
+          <label class="md-nav__link" for="__nav_16" id="__nav_16_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Dessiner sur les Graphes
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_16_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_16">
+            <span class="md-nav__icon md-icon"></span>
+            Dessiner sur les Graphes
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../draw-on-charts/navigate-on-charts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Naviguer dans le graphique
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../draw-on-charts/draw-trend-lines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Tracer des tendances
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../draw-on-charts/annote-price-date/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Annoter des prix et des dates
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../draw-on-charts/annotate-charts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Annoter les graphes
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_17" >
+        
+          
+          <label class="md-nav__link" for="__nav_17" id="__nav_17_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Interface & Configuration
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_17_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_17">
+            <span class="md-nav__icon md-icon"></span>
+            Interface & Configuration
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interface-configuration/styles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Styles
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interface-configuration/ui-configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Configuration & Settings
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interface-configuration/windows-management/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Gestion automatisée des fenêtres
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interface-configuration/dark-mode/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Mode sombre (dark mode)
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interface-configuration/console-bottom-right/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Console en bas à droite
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../open-software/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Open Software & Logiciel
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tradinginpython-vs-tradingview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    TradingInPython vs TradingView
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_20" >
+        
+          
+          <label class="md-nav__link" for="__nav_20" id="__nav_20_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Notes
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_20_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_20">
+            <span class="md-nav__icon md-icon"></span>
+            Notes
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/images/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Images
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/titres/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Titres
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/notes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Notes
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/colors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Colors
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/syntaxe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Syntaxe
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/glossaire/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Glossaire
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/tooltips/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Tooltips
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/material/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Material
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../indicators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Indicateurs Techniques
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../glossaire/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Glossaire
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../support-faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Support & FAQ
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mentions-legales/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Mentions légales
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#comprendre-le-regime-de-marche-avant-de-prendre-position" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comprendre le régime de marché avant de prendre position
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-regime-de-marche-la-synthese-du-diagnostic" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le régime de marché : la synthèse du diagnostic
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le régime de marché : la synthèse du diagnostic">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#les-sept-regimes-possibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les sept régimes possibles
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#direction-que-font-reellement-les-grands-indices" class="md-nav__link">
+    <span class="md-ellipsis">
+      Direction : que font réellement les grands indices ?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Direction : que font réellement les grands indices ?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pourquoi-le-seuil-de-70-est-il-important" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pourquoi le seuil de 70 % est-il important ?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lire-les-informations-de-la-carte" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lire les informations de la carte
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#participation-combien-dactions-participent-reellement-au-mouvement" class="md-nav__link">
+    <span class="md-ellipsis">
+      Participation : combien d'actions participent réellement au mouvement ?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Participation : combien d&#39;actions participent réellement au mouvement ?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#le-pourcentage-de-titres-au-dessus-de-la-mm50" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le pourcentage de titres au-dessus de la MM50
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#le-pourcentage-de-titres-au-dessus-de-la-mm200" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le pourcentage de titres au-dessus de la MM200
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plus-hauts-et-plus-bas-sur-52-semaines" class="md-nav__link">
+    <span class="md-ellipsis">
+      Plus-hauts et plus-bas sur 52 semaines
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hausses-et-baisses-de-la-derniere-seance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Hausses et baisses de la dernière séance
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#equipondere-contre-pondere-rsp-spy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Équipondéré contre pondéré : RSP / SPY
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#petites-capitalisations-contre-grandes-capitalisations-iwm-spy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Petites capitalisations contre grandes capitalisations : IWM / SPY
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#comment-le-verdict-participation-est-il-calcule" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comment le verdict Participation est-il calculé ?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#risque-mesurer-la-tension-derriere-les-mouvements-de-prix" class="md-nav__link">
+    <span class="md-ellipsis">
+      Risque : mesurer la tension derrière les mouvements de prix
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Risque : mesurer la tension derrière les mouvements de prix">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#le-vix-le-thermometre-de-la-volatilite" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le VIX : le thermomètre de la volatilité
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vix-vix-3-mois-la-structure-a-terme" class="md-nav__link">
+    <span class="md-ellipsis">
+      VIX / VIX 3 mois : la structure à terme
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vvix-la-volatilite-de-la-volatilite" class="md-nav__link">
+    <span class="md-ellipsis">
+      VVIX : la volatilité de la volatilité
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#prime-de-variance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Prime de variance
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#le-credit-hyg-ief" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le crédit : HYG / IEF
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fear-greed-et-putcall" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fear &amp; Greed et Put/Call
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pourquoi-le-verdict-risque-peut-il-etre-different-du-vix" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pourquoi le verdict Risque peut-il être différent du VIX ?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#leadership-ou-va-reellement-largent" class="md-nav__link">
+    <span class="md-ellipsis">
+      Leadership : où va réellement l'argent ?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Leadership : où va réellement l&#39;argent ?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#les-secteurs-cycliques" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les secteurs cycliques
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-secteurs-defensifs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les secteurs défensifs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#le-classement-des-secteurs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le classement des secteurs
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#catalyseurs-surveiller-les-evenements-susceptibles-de-deplacer-les-marches" class="md-nav__link">
+    <span class="md-ellipsis">
+      Catalyseurs : surveiller les événements susceptibles de déplacer les marchés
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Catalyseurs : surveiller les événements susceptibles de déplacer les marchés">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#les-horaires-des-marches" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les horaires des marchés
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-evenements-des-sept-prochains-jours" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les événements des sept prochains jours
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#divergences-et-points-dattention-les-signaux-a-ne-pas-ignorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Divergences et points d'attention : les signaux à ne pas ignorer
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Divergences et points d&#39;attention : les signaux à ne pas ignorer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pourquoi-la-peur-extreme-merite-une-attention-particuliere" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pourquoi la peur extrême mérite une attention particulière ?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-calcul-du-regime-final-la-logique-decisionnelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le calcul du régime final : la logique décisionnelle
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le calcul du régime final : la logique décisionnelle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#une-decision-en-deux-temps" class="md-nav__link">
+    <span class="md-ellipsis">
+      Une décision en deux temps
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#arbre-de-decision-simplifie" class="md-nav__link">
+    <span class="md-ellipsis">
+      Arbre de décision simplifié
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#que-se-passe-t-il-lorsquune-donnee-est-indisponible" class="md-nav__link">
+    <span class="md-ellipsis">
+      Que se passe-t-il lorsqu'une donnée est indisponible ?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pourquoi-leadership-et-catalyseurs-ne-changent-ils-pas-le-regime" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pourquoi Leadership et Catalyseurs ne changent-ils pas le régime ?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#application-au-briefing-du-30-novembre-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      Application au Briefing du 30 novembre 2026
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-retenir" class="md-nav__link">
+    <span class="md-ellipsis">
+      À retenir
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exemple-de-lecture-que-nous-apprend-le-briefing-du-30-novembre-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      Exemple de lecture : que nous apprend le Briefing du 30 novembre 2026 ?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Exemple de lecture : que nous apprend le Briefing du 30 novembre 2026 ?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#direction-une-structure-encore-fragile" class="md-nav__link">
+    <span class="md-ellipsis">
+      Direction : une structure encore fragile
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#participation-une-amelioration-qui-reste-insuffisante" class="md-nav__link">
+    <span class="md-ellipsis">
+      Participation : une amélioration qui reste insuffisante
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#risque-une-detente-partielle-mais-pas-de-retour-au-calme" class="md-nav__link">
+    <span class="md-ellipsis">
+      Risque : une détente partielle, mais pas de retour au calme
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#leadership-les-investisseurs-privilegient-les-defensifs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Leadership : les investisseurs privilégient les défensifs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#catalyseurs-un-calendrier-charge" class="md-nav__link">
+    <span class="md-ellipsis">
+      Catalyseurs : un calendrier chargé
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pourquoi-le-regime-final-est-il-transition" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pourquoi le régime final est-il TRANSITION ?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comment-utiliser-le-briefing-dans-sa-routine-quotidienne" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comment utiliser le Briefing dans sa routine quotidienne ?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion-trader-le-marche-que-lon-a-pas-celui-que-lon-voudrait-avoir" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conclusion : trader le marché que l'on a, pas celui que l'on voudrait avoir
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+  <h1>Briefing</h1>
+
+<h2 id="comprendre-le-regime-de-marche-avant-de-prendre-position">Comprendre le régime de marché avant de prendre position<a class="headerlink" href="#comprendre-le-regime-de-marche-avant-de-prendre-position" title="Permanent link">&para;</a></h2>
+<p>Sur un desk de trading à Wall Street, avant de chercher une opportunité d'achat ou de vente, on commence par répondre à une question beaucoup plus importante : <span class="text-keyword">dans quel type de marché sommes-nous en train d'évoluer ?</span></p>
+<p>Un marché haussier n'est pas nécessairement un marché sain. Les grands indices peuvent progresser alors que la majorité des actions recule. La volatilité peut diminuer, mais le marché du crédit peut envoyer des signaux de tension. Certains secteurs peuvent continuer à monter tandis que les investisseurs délaissent progressivement les activités les plus sensibles à la croissance économique.</p>
+<p>C'est précisément le problème auquel répond le premier onglet <span class="text-keyword">Briefing</span> du tableau de bord des marchés financiers de TradingInPython.</p>
+<p>Son objectif est de synthétiser plusieurs dimensions du marché pour établir un diagnostic global : sa direction, la qualité de sa participation, son niveau de risque, les secteurs qui prennent le leadership et les événements susceptibles de provoquer de la volatilité.</p>
+<p>Il ne s'agit pas de prédire le prochain mouvement du CAC 40 ou du S&amp;P 500. Il s'agit de comprendre l'environnement dans lequel nous devons prendre nos décisions de trading.</p>
+<figure style="text-align: center;">
+  <a href="/images/market-dashboard/briefing.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Briefing">
+    <img src="/images/market-dashboard/briefing.png"/>
+  </a>
+  <figcaption><em>TradingInPython - Tableau de bord des marchés - Briefing</em></figcaption>
+</figure>
+
+<h2 id="le-regime-de-marche-la-synthese-du-diagnostic">Le régime de marché : la synthèse du diagnostic<a class="headerlink" href="#le-regime-de-marche-la-synthese-du-diagnostic" title="Permanent link">&para;</a></h2>
+<p>La première information à regarder est le bandeau supérieur intitulé <span class="text-keyword">Régime de marché</span>.</p>
+<p>C'est la conclusion générale du Briefing. Elle synthétise trois dimensions fondamentales :</p>
+<ul>
+<li><span class="text-keyword">Direction</span> : les grands indices sont-ils majoritairement haussiers ou baissiers ?</li>
+<li><span class="text-keyword">Participation</span> : le mouvement est-il partagé par une majorité d'actions ?</li>
+<li><span class="text-keyword">Risque</span> : les conditions de marché sont-elles favorables ou sous tension ?</li>
+</ul>
+<p>Ces trois piliers reçoivent chacun une note de -1, 0 ou +1.</p>
+<p>Deux autres dimensions viennent compléter l'analyse :</p>
+<ul>
+<li><span class="text-keyword">Leadership</span> : quels secteurs attirent les capitaux ?</li>
+<li><span class="text-keyword">Catalyseurs</span> : quels événements ou échéances peuvent perturber les marchés ?</li>
+</ul>
+<p>Une distinction importante : le leadership et les catalyseurs ne modifient pas directement le régime calculé. Ils permettent plutôt d'affiner l'interprétation et d'adapter le plan de jeu.</p>
+<h3 id="les-sept-regimes-possibles">Les sept régimes possibles<a class="headerlink" href="#les-sept-regimes-possibles" title="Permanent link">&para;</a></h3>
+<p>TradingInPython identifie sept configurations :</p>
+<table>
+<thead>
+<tr>
+<th>Régime</th>
+<th>Lecture du marché</th>
+<th>Attitude envisagée</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Haussier sain</td>
+<td>Direction positive, bonne participation et risque maîtrisé.</td>
+<td>Suivre la tendance, acheter les replis, taille normale.</td>
+</tr>
+<tr>
+<td>Haussier à confirmer</td>
+<td>Les indices montent, mais tous les signaux ne suivent pas.</td>
+<td>Exiger des confirmations, taille mesurée.</td>
+</tr>
+<tr>
+<td>Haussier étroit</td>
+<td>La hausse repose sur une participation insuffisante.</td>
+<td>Privilégier les leaders, réduire la taille et éviter de poursuivre les cassures.</td>
+</tr>
+<tr>
+<td>Transition</td>
+<td>Aucun biais directionnel suffisamment établi.</td>
+<td>Réduire la taille, rester sélectif et privilégier les niveaux clés.</td>
+</tr>
+<tr>
+<td>Correction</td>
+<td>Les indices sont sous pression, sans stress extrême.</td>
+<td>Prudence à l'achat, surveiller les résistances.</td>
+</tr>
+<tr>
+<td>Risk-off</td>
+<td>La tendance baissière s'accompagne de tensions sur le risque.</td>
+<td>Réduire l'exposition, protéger le capital et resserrer les stops.</td>
+</tr>
+<tr>
+<td>Capitulation possible</td>
+<td>Marché baissier, participation faible et stress extrême.</td>
+<td>Surveiller les configurations de capitulation, avec une taille réduite.</td>
+</tr>
+</tbody>
+</table>
+<p>Le résultat ne repose donc pas sur une simple moyenne des cinq piliers. Il suit une logique conditionnelle.</p>
+<p>Par exemple, une tendance haussière accompagnée d'une participation étroite n'est pas considérée comme un marché haussier sain. De même, une tendance baissière associée à une participation faible et à un stress extrême peut être classée en capitulation possible.</p>
+<p><span class="text-keyword">C'est une distinction essentielle : le marché donne parfois l'impression de monter ou de baisser, mais sa structure interne peut raconter une autre histoire.</span></p>
+<h2 id="direction-que-font-reellement-les-grands-indices">Direction : que font réellement les grands indices ?<a class="headerlink" href="#direction-que-font-reellement-les-grands-indices" title="Permanent link">&para;</a></h2>
+<p>La première carte mesure la direction générale des marchés actions.</p>
+<p>TradingInPython observe huit grands indices internationaux :</p>
+<ul>
+<li>S&amp;P 500 ;</li>
+<li>Nasdaq ;</li>
+<li>Dow Jones ;</li>
+<li>CAC 40 ;</li>
+<li>DAX ;</li>
+<li>FTSE 100 ;</li>
+<li>Nikkei 225 ;</li>
+<li>Hang Seng.</li>
+</ul>
+<p>Pour chaque indice, le programme compare le dernier cours de clôture à deux moyennes mobiles :</p>
+<ul>
+<li>MM50 : moyenne mobile des 50 dernières séances ;</li>
+<li>MM200 : moyenne mobile des 200 dernières séances.</li>
+</ul>
+<p>La classification est la suivante :</p>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Interprétation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cours supérieur à MM50 et MM200</td>
+<td>Tendance haussière</td>
+</tr>
+<tr>
+<td>Cours inférieur à MM50 et MM200</td>
+<td>Tendance baissière</td>
+</tr>
+<tr>
+<td>Cours situé entre les deux moyennes</td>
+<td>Tendance neutre</td>
+</tr>
+</tbody>
+</table>
+<p>Le grand indicateur numérique indique combien d'indices sont actuellement en tendance haussière.</p>
+<h3 id="pourquoi-le-seuil-de-70-est-il-important">Pourquoi le seuil de 70 % est-il important ?<a class="headerlink" href="#pourquoi-le-seuil-de-70-est-il-important" title="Permanent link">&para;</a></h3>
+<p>Pour que le programme considère que le marché est globalement haussier ou baissier il faut qu'au moins 70 % des indices suivis présentent le même régime.</p>
+<p>Avec huit indices, cela représente six indices.</p>
+<p>Si six indices ou davantage sont haussiers, le pilier Direction devient <span class="text-keyword">HAUSSIER</span>. Si six ou davantage sont baissiers, il devient <span class="text-keyword">BAISSIER</span>. Dans les autres situations, il reste <span class="text-keyword">MIXTE</span>.</p>
+<p>Cette règle évite de donner trop d'importance à un mouvement isolé.</p>
+<h3 id="lire-les-informations-de-la-carte">Lire les informations de la carte<a class="headerlink" href="#lire-les-informations-de-la-carte" title="Permanent link">&para;</a></h3>
+<p>La courbe rouge ou verte représente l'évolution du S&amp;P 500 sur environ six mois.</p>
+<p>Sous cette courbe, chaque indice dispose de deux performances :</p>
+<ul>
+<li><span class="text-keyword">1 jour</span> : évolution de la dernière séance ;</li>
+<li><span class="text-keyword">1 mois</span> : évolution sur environ 21 séances de Bourse.</li>
+</ul>
+<p>De plus, les pastilles colorées indiquent la classification par rapport aux moyennes mobiles.</p>
+<p>Il faut donc distinguer deux choses : un indice peut progresser sur la dernière séance tout en restant dans une tendance baissière de moyen terme.</p>
+<p><span class="text-keyword">Lecture de trader :</span> je regarde d'abord la répartition des tendances. Une hausse ponctuelle ne suffit jamais à inverser un diagnostic construit sur les moyennes mobiles.</p>
+<h2 id="participation-combien-dactions-participent-reellement-au-mouvement">Participation : combien d'actions participent réellement au mouvement ?<a class="headerlink" href="#participation-combien-dactions-participent-reellement-au-mouvement" title="Permanent link">&para;</a></h2>
+<p>C'est une des informations les plus importantes du Briefing.</p>
+<p>En analyse technique, on parle de <em>Market Breadth</em>, ou largeur du marché.</p>
+<p>Imaginons que le S&amp;P 500 progresse de 2 % en quelques séances. Cette hausse peut être portée par seulement quelques grandes capitalisations, tandis que des centaines d'autres actions restent sous leurs moyennes mobiles.</p>
+<p>Dans ce cas, l'indice donne une impression de solidité qui ne correspond pas nécessairement à l'ensemble du marché.</p>
+<p>La Participation répond à la question :</p>
+<p><span class="text-keyword">La hausse est-elle réellement partagée par les actions qui composent notre univers de suivi ?</span></p>
+<h3 id="le-pourcentage-de-titres-au-dessus-de-la-mm50">Le pourcentage de titres au-dessus de la MM50<a class="headerlink" href="#le-pourcentage-de-titres-au-dessus-de-la-mm50" title="Permanent link">&para;</a></h3>
+<p>Le premier indicateur mesure la proportion de titres dont le cours de clôture est supérieur à leur moyenne mobile à 50 séances.</p>
+<p>Quelques repères utilisés par TradingInPython :</p>
+<table>
+<thead>
+<tr>
+<th>Pourcentage au-dessus de MM50</th>
+<th>Interprétation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60 % ou plus</td>
+<td>Participation large</td>
+</tr>
+<tr>
+<td>Entre 40 et 60 %</td>
+<td>Participation intermédiaire</td>
+</tr>
+<tr>
+<td>40 % ou moins</td>
+<td>Participation faible</td>
+</tr>
+</tbody>
+</table>
+<p>Cette mesure est particulièrement intéressante pour identifier la qualité d'un mouvement à court et moyen terme.</p>
+<p>Si seulement 30 ou 35 % des titres sont au-dessus de leur MM50, cela signifie que la majorité de l'univers suivi reste sous cette moyenne.</p>
+<h3 id="le-pourcentage-de-titres-au-dessus-de-la-mm200">Le pourcentage de titres au-dessus de la MM200<a class="headerlink" href="#le-pourcentage-de-titres-au-dessus-de-la-mm200" title="Permanent link">&para;</a></h3>
+<p>Le même calcul est effectué avec la moyenne mobile à 200 séances.</p>
+<p>La MM200 donne une vision plus long terme de la structure du marché.</p>
+<p>TradingInPython utilise les repères suivants :</p>
+<ul>
+<li>55 % ou davantage : participation longue favorable ;</li>
+<li>entre 45 et 55 % : situation intermédiaire ;</li>
+<li>45 % ou moins : participation longue faible.</li>
+</ul>
+<p>Une faiblesse simultanée des pourcentages au-dessus des MM50 et MM200 révèle un marché dont la structure interne est fragile.</p>
+<h3 id="plus-hauts-et-plus-bas-sur-52-semaines">Plus-hauts et plus-bas sur 52 semaines<a class="headerlink" href="#plus-hauts-et-plus-bas-sur-52-semaines" title="Permanent link">&para;</a></h3>
+<p>Cet indicateur compare le nombre de titres inscrivant un nouveau plus-haut à celui des titres inscrivant un nouveau plus-bas sur environ 52 semaines.</p>
+<p>La différence est particulièrement intéressante :</p>
+<ul>
+<li>davantage de nouveaux plus-hauts : amélioration de la largeur du marché ;</li>
+<li>davantage de nouveaux plus-bas : détérioration de la structure interne.</li>
+</ul>
+<p>Le tableau affiche le solde entre ces deux populations.</p>
+<h3 id="hausses-et-baisses-de-la-derniere-seance">Hausses et baisses de la dernière séance<a class="headerlink" href="#hausses-et-baisses-de-la-derniere-seance" title="Permanent link">&para;</a></h3>
+<p>On retrouve également le nombre de titres en hausse et en baisse sur la dernière séance.</p>
+<p>C'est une photographie très courte du marché.</p>
+<p>Une majorité de titres en hausse indique que la séance est positive au-delà des seuls indices majeurs. Mais il faut rester prudent : une seule séance ne suffit pas à établir une tendance durable.</p>
+<h3 id="equipondere-contre-pondere-rsp-spy">Équipondéré contre pondéré : RSP / SPY<a class="headerlink" href="#equipondere-contre-pondere-rsp-spy" title="Permanent link">&para;</a></h3>
+<p>Voilà un autre indicateur très intéressant.</p>
+<p>Le S&amp;P 500 classique est pondéré par capitalisation boursière : les plus grandes entreprises ont donc une influence beaucoup plus importante sur son évolution.</p>
+<p>À l'inverse, le RSP (Invesco S&amp;P 500 Equal Weight ETF) donne un poids comparable aux différentes sociétés de l'indice.</p>
+<p>La comparaison de leurs performances permet de répondre à la question :</p>
+<p><span class="text-keyword">Les grandes capitalisations portent-elles seules le marché, ou les autres entreprises participent-elles également à la hausse ?</span></p>
+<p>Un écart positif en faveur du RSP indique une participation plus équilibrée.</p>
+<h3 id="petites-capitalisations-contre-grandes-capitalisations-iwm-spy">Petites capitalisations contre grandes capitalisations : IWM / SPY<a class="headerlink" href="#petites-capitalisations-contre-grandes-capitalisations-iwm-spy" title="Permanent link">&para;</a></h3>
+<p>Le dernier indicateur compare le Russell 2000, représenté par l'ETF IWM, au S&amp;P 500 représenté par SPY.</p>
+<p>Il permet de savoir si les petites capitalisations participent elles aussi au mouvement.</p>
+<p>Une surperformance des petites capitalisations peut témoigner d'un élargissement de la participation et d'un regain d'appétit pour le risque.</p>
+<h3 id="comment-le-verdict-participation-est-il-calcule">Comment le verdict Participation est-il calculé ?<a class="headerlink" href="#comment-le-verdict-participation-est-il-calcule" title="Permanent link">&para;</a></h3>
+<p>Le score repose sur quatre composantes :</p>
+<ol>
+<li>Le pourcentage de titres au-dessus de la MM50.</li>
+<li>Le pourcentage de titres au-dessus de la MM200.</li>
+<li>Le solde des plus-hauts et plus-bas sur 52 semaines, rapporté à l'univers analysé.</li>
+<li>L'écart de performance entre l'équipondéré et le pondéré.</li>
+</ol>
+<p>Chaque composante reçoit une note de -1, 0 ou +1.</p>
+<p>La somme permet d'obtenir le verdict :</p>
+<ul>
+<li><span class="text-keyword">LARGE</span> : total d'au moins +2 ;</li>
+<li><span class="text-keyword">ÉTROITE</span> : total inférieur ou égal à -2 ;</li>
+<li><span class="text-keyword">MITIGÉE</span> : résultat intermédiaire.</li>
+</ul>
+<p>Il faut disposer d'au moins deux composantes exploitables pour calculer le score.</p>
+<p>Les hausses/baisses quotidiennes, la progression de la largeur sur cinq séances et la comparaison petites/grandes capitalisations sont également affichées. Elles apportent du contexte, mais ne rentrent pas directement dans ce calcul à quatre composantes.</p>
+<p><span class="text-keyword">Lecture de trader :</span> une hausse des indices accompagnée d'une participation faible doit immédiatement éveiller notre méfiance. Ce type de configuration peut précéder une dégradation plus générale du marché.</p>
+<h2 id="risque-mesurer-la-tension-derriere-les-mouvements-de-prix">Risque : mesurer la tension derrière les mouvements de prix<a class="headerlink" href="#risque-mesurer-la-tension-derriere-les-mouvements-de-prix" title="Permanent link">&para;</a></h2>
+<p>Un marché peut être hésitant sans être dangereux. À l'inverse, un marché qui semble relativement stable peut présenter des signes de tension dans les instruments de couverture ou sur le marché obligataire.</p>
+<p>Le pilier Risque cherche à identifier ces changements.</p>
+<h3 id="le-vix-le-thermometre-de-la-volatilite">Le VIX : le thermomètre de la volatilité<a class="headerlink" href="#le-vix-le-thermometre-de-la-volatilite" title="Permanent link">&para;</a></h3>
+<p>Le VIX mesure la volatilité implicite anticipée par les options sur le S&amp;P 500.</p>
+<p>On le surnomme souvent l'indice de la peur.</p>
+<p>Dans TradingInPython on distingue quatre zones :</p>
+<table>
+<thead>
+<tr>
+<th>Niveau du VIX</th>
+<th>Zone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inférieur à 15</td>
+<td>Calme</td>
+</tr>
+<tr>
+<td>De 15 à moins de 20</td>
+<td>Normal</td>
+</tr>
+<tr>
+<td>De 20 à moins de 30</td>
+<td>Tendu</td>
+</tr>
+<tr>
+<td>30 ou davantage</td>
+<td>Panique</td>
+</tr>
+</tbody>
+</table>
+<p>Il faut aussi regarder sa variation récente.</p>
+<p>Une hausse rapide du VIX peut indiquer que les intervenants achètent davantage de protection contre les mouvements baissiers. Une baisse traduit généralement un apaisement de cette demande de protection.</p>
+<div class="admonition note">
+<p class="admonition-title">Attention</p>
+<p>Un VIX élevé ne signifie pas automatiquement que le marché va baisser. Il indique avant tout que les options intègrent davantage de volatilité anticipée.</p>
+</div>
+<h3 id="vix-vix-3-mois-la-structure-a-terme">VIX / VIX 3 mois : la structure à terme<a class="headerlink" href="#vix-vix-3-mois-la-structure-a-terme" title="Permanent link">&para;</a></h3>
+<p>Cet indicateur compare la volatilité de court terme à celle attendue sur un horizon plus éloigné.</p>
+<p>Deux configurations sont particulièrement intéressantes :</p>
+<ul>
+<li><span class="text-keyword">Contango</span> : le VIX est relativement inférieur au VIX à trois mois. C'est généralement une structure compatible avec un environnement plus calme.</li>
+<li><span class="text-keyword">Backwardation</span> : le VIX dépasse le VIX à trois mois. La volatilité de court terme devient plus chère, ce qui traduit une tension immédiate.</li>
+</ul>
+<p>TradingInPython utilise un ratio inférieur ou égal à 0,90 comme repère favorable, et un ratio égal ou supérieur à 1 comme seuil de backwardation.</p>
+<p>Une valeur intermédiaire doit être considérée avec davantage de nuance.</p>
+<h3 id="vvix-la-volatilite-de-la-volatilite">VVIX : la volatilité de la volatilité<a class="headerlink" href="#vvix-la-volatilite-de-la-volatilite" title="Permanent link">&para;</a></h3>
+<p>Le VVIX mesure la volatilité implicite des options sur le VIX.</p>
+<p>Autrement dit, il ne mesure pas directement la volatilité des actions : il mesure à quel point les intervenants anticipent des variations de la volatilité elle-même.</p>
+<p>Une hausse importante du VVIX peut signaler une nervosité accrue sur le marché des options.</p>
+<p>Les repères utilisés sont :</p>
+<ul>
+<li>moins de 85 : situation relativement calme ;</li>
+<li>de 85 à moins de 110 : vigilance ;</li>
+<li>110 ou davantage : stress élevé.</li>
+</ul>
+<h3 id="prime-de-variance">Prime de variance<a class="headerlink" href="#prime-de-variance" title="Permanent link">&para;</a></h3>
+<p>TradingInPython compare le VIX à la volatilité réalisée du S&amp;P 500 sur les 20 dernières séances.</p>
+<p>La différence permet d'apprécier l'écart entre la volatilité implicite et la volatilité effectivement observée.</p>
+<p>Une prime négative signifie que la volatilité implicite est inférieure à la volatilité réalisée.</p>
+<p>Dans la logique du programme, cela signifie que le marché peut sous-évaluer le risque par rapport aux mouvements effectivement constatés.</p>
+<h3 id="le-credit-hyg-ief">Le crédit : HYG / IEF<a class="headerlink" href="#le-credit-hyg-ief" title="Permanent link">&para;</a></h3>
+<p>Un autre signal important provient du marché obligataire.</p>
+<p>Le ratio HYG / IEF compare :</p>
+<ul>
+<li>HYG : les obligations d'entreprises à haut rendement.</li>
+<li>IEF : les obligations du Trésor américain à échéance intermédiaire, de 7 à 10 ans.</li>
+</ul>
+<p>Lorsque ce ratio se détériore, les obligations d'entreprises risquées sous-performent les obligations d'État.</p>
+<p>Cela peut traduire une augmentation de l'<span class="text-keyword">aversion au risque</span> et une <span class="text-keyword">dégradation des conditions de crédit</span>.</p>
+<h3 id="fear-greed-et-putcall">Fear &amp; Greed et Put/Call<a class="headerlink" href="#fear-greed-et-putcall" title="Permanent link">&para;</a></h3>
+<p>Deux indicateurs complètent cette lecture :</p>
+<p><span class="text-keyword">CNN Fear &amp; Greed</span></p>
+<p>Cet indicateur synthétise plusieurs dimensions du sentiment des investisseurs sur une échelle de 0 à 100.</p>
+<p>Une valeur faible traduit la peur. Une valeur élevée traduit l'avidité.</p>
+<p>TradingInPython considère notamment un score inférieur à 25 comme un signal de peur extrême.</p>
+<p><span class="text-keyword">Cboe Put/Call Ratio</span></p>
+<p>Ce ratio compare le volume des options Put à celui des options Call.</p>
+<p>Une hausse importante du ratio peut révéler une demande accrue de protection ou des anticipations baissières.</p>
+<p>Le seuil de 1,20 est utilisé comme repère de protection importante.</p>
+<h3 id="pourquoi-le-verdict-risque-peut-il-etre-different-du-vix">Pourquoi le verdict Risque peut-il être différent du VIX ?<a class="headerlink" href="#pourquoi-le-verdict-risque-peut-il-etre-different-du-vix" title="Permanent link">&para;</a></h3>
+<p>Le verdict global Risque ne dépend pas uniquement du niveau du VIX.</p>
+<p>Le programme agrège sept composantes :</p>
+<ul>
+<li>niveau du VIX,</li>
+<li>évolution du VIX sur cinq séances,</li>
+<li>structure à terme du VIX,</li>
+<li>VVIX,</li>
+<li>SKEW,</li>
+<li>prime de variance,</li>
+<li>comportement relatif du crédit.</li>
+</ul>
+<p>Les données disponibles reçoivent des notes de -1, 0 ou +1. Le score nécessite au moins trois composantes exploitables.</p>
+<p>La somme permet de déterminer si le risque est considéré comme calme, tendu ou intermédiaire.</p>
+<p>Le drapeau <span class="text-keyword">Stress extrême</span> est, lui, calculé séparément. Il peut être activé par un VIX élevé, une backwardation suffisamment marquée, une peur extrême ou un Put/Call particulièrement élevé.</p>
+<p>C'est pourquoi un verdict <span class="text-keyword">VIGILANCE</span> peut parfaitement coexister avec un indicateur <span class="text-keyword">Stress extrême : OUI</span>.</p>
+<p>L'un représente une synthèse de plusieurs facteurs, l'autre signale qu'au moins un seuil critique a été franchi.</p>
+<h2 id="leadership-ou-va-reellement-largent">Leadership : où va réellement l'argent ?<a class="headerlink" href="#leadership-ou-va-reellement-largent" title="Permanent link">&para;</a></h2>
+<p>Le pilier Leadership s'intéresse aux rotations sectorielles.</p>
+<p>Il ne suffit pas de savoir si le marché progresse ou recule. Il est également important d'identifier les secteurs qui surperforment.</p>
+<p>En Bourse, les rotations sectorielles peuvent révéler un changement de comportement des investisseurs avant même qu'une tendance générale des indices soit clairement établie.</p>
+<p>TradingInPython répartit les secteurs américains en deux grandes catégories.</p>
+<h3 id="les-secteurs-cycliques">Les secteurs cycliques<a class="headerlink" href="#les-secteurs-cycliques" title="Permanent link">&para;</a></h3>
+<p>Ils sont généralement plus sensibles à la croissance économique et à l'évolution de la demande :</p>
+<ul>
+<li>Technologie ;</li>
+<li>Consommation cyclique ;</li>
+<li>Industrie ;</li>
+<li>Finance ;</li>
+<li>Matériaux ;</li>
+<li>Communication.</li>
+</ul>
+<h3 id="les-secteurs-defensifs">Les secteurs défensifs<a class="headerlink" href="#les-secteurs-defensifs" title="Permanent link">&para;</a></h3>
+<p>Ils sont traditionnellement considérés comme plus résistants aux ralentissements économiques :</p>
+<ul>
+<li>Consommation de base ;</li>
+<li>Santé ;</li>
+<li>Services publics ;</li>
+<li>Immobilier.</li>
+</ul>
+<p>Le programme calcule la performance moyenne de chaque groupe sur environ un mois.</p>
+<p>Il compare ensuite les deux résultats.</p>
+<table>
+<thead>
+<tr>
+<th>Écart cycliques - défensifs</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supérieur ou égal à +1 point</td>
+<td>Offensif</td>
+</tr>
+<tr>
+<td>Entre -1 et +1 point</td>
+<td>Mixte</td>
+</tr>
+<tr>
+<td>Inférieur ou égal à -1 point</td>
+<td>Défensif</td>
+</tr>
+</tbody>
+</table>
+<p>Un leadership offensif indique une meilleure performance des secteurs sensibles à la croissance.</p>
+<p>Un leadership défensif indique au contraire que les secteurs traditionnellement plus résistants prennent l'avantage.</p>
+<h3 id="le-classement-des-secteurs">Le classement des secteurs<a class="headerlink" href="#le-classement-des-secteurs" title="Permanent link">&para;</a></h3>
+<p>La partie gauche de la carte présente les trois meilleurs et les trois moins bons secteurs américains sur un mois.</p>
+<p>Les barres permettent de visualiser immédiatement les écarts de performance.</p>
+<p>La partie droite présente :</p>
+<ul>
+<li>la performance moyenne des secteurs cycliques ;</li>
+<li>la performance moyenne des secteurs défensifs ;</li>
+<li>l'écart entre les deux groupes.</li>
+</ul>
+<p>Elle affiche également les variations quotidiennes du pétrole, de l'or et de l'argent.</p>
+<p>Ces dernières apportent un éclairage complémentaire sur les marchés des matières premières, mais ne participent pas au calcul du score Leadership.</p>
+<p><span class="text-keyword">Lecture de trader :</span> lorsque les indices se maintiennent mais que les secteurs défensifs prennent nettement le dessus, je considère qu'il s'agit d'un signal de prudence. Les investisseurs peuvent commencer à privilégier la protection plutôt que la recherche de performance.</p>
+<h2 id="catalyseurs-surveiller-les-evenements-susceptibles-de-deplacer-les-marches">Catalyseurs : surveiller les événements susceptibles de déplacer les marchés<a class="headerlink" href="#catalyseurs-surveiller-les-evenements-susceptibles-de-deplacer-les-marches" title="Permanent link">&para;</a></h2>
+<p>La dernière carte concerne le calendrier et l'activité des grandes places financières.</p>
+<p>Elle répond à deux questions :</p>
+<ul>
+<li>Quelles places boursières sont actuellement ouvertes ?</li>
+<li>Quels événements importants sont susceptibles d'intervenir dans les prochains jours ?</li>
+</ul>
+<h3 id="les-horaires-des-marches">Les horaires des marchés<a class="headerlink" href="#les-horaires-des-marches" title="Permanent link">&para;</a></h3>
+<p>TradingInPython affiche les informations de quatre grandes places :</p>
+<ul>
+<li>Tokyo ;</li>
+<li>Paris ;</li>
+<li>Londres ;</li>
+<li>New York.</li>
+</ul>
+<p>Chaque marché est accompagné de son état : ouvert, en pause ou fermé, ainsi que du temps restant avant son ouverture ou sa fermeture.</p>
+<p>C'est un élément pratique pour situer le marché dans la journée internationale.</p>
+<p>Les horaires ont leur importance : l'arrivée des intervenants européens, l'ouverture de Wall Street ou la clôture américaine peuvent modifier la liquidité et le comportement des indices.</p>
+<h3 id="les-evenements-des-sept-prochains-jours">Les événements des sept prochains jours<a class="headerlink" href="#les-evenements-des-sept-prochains-jours" title="Permanent link">&para;</a></h3>
+<p>Le calendrier présente les événements économiques et certaines échéances de marché.</p>
+<p>Il peut notamment intégrer :</p>
+<ul>
+<li>les annonces macroéconomiques ;</li>
+<li>les événements de politique monétaire ;</li>
+<li>les échéances liées aux marchés d'options ;</li>
+<li>certaines échéances particulières comme les expirations simultanées de contrats.</li>
+</ul>
+<p>Les événements importants sont mis en évidence.</p>
+<p>Le verdict Catalyseurs suit une règle simple :</p>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Événement important aujourd'hui</td>
+<td>Chargé</td>
+</tr>
+<tr>
+<td>Événement dans les deux prochains jours</td>
+<td>À surveiller</td>
+</tr>
+<tr>
+<td>Aucun événement proche</td>
+<td>Léger</td>
+</tr>
+</tbody>
+</table>
+<p>Il s'agit d'un indicateur de calendrier et non d'une prévision de l'impact de l'événement.</p>
+<p>Une annonce de banque centrale peut provoquer une forte réaction, mais elle peut également être parfaitement anticipée par les marchés.</p>
+<p><span class="text-keyword">Lecture de trader :</span> je ne prends jamais une position importante sans regarder ce qui figure au calendrier. Une configuration technique intéressante juste avant une annonce majeure peut présenter un rapport risque/rendement très différent de celui observé en séance normale.</p>
+<h2 id="divergences-et-points-dattention-les-signaux-a-ne-pas-ignorer">Divergences et points d'attention : les signaux à ne pas ignorer<a class="headerlink" href="#divergences-et-points-dattention-les-signaux-a-ne-pas-ignorer" title="Permanent link">&para;</a></h2>
+<p>C'est la dernière partie du Briefing, et probablement l'une des plus intéressantes pour un trader expérimenté.</p>
+<p>Les marchés financiers ne sont pas toujours cohérents.</p>
+<p>Un indice peut progresser alors que sa participation se détériore. La volatilité peut augmenter malgré une hausse des cours. Les secteurs défensifs peuvent surperformer alors que les grands indices restent orientés à la hausse.</p>
+<p>Ces contradictions sont appelées des <span class="text-keyword">divergences</span>.</p>
+<p>Le programme recherche automatiquement plusieurs situations :</p>
+<ul>
+<li>Des indices proches de leurs plus-hauts annuels alors que la participation reste faible.</li>
+<li>Une dégradation de la largeur du marché malgré une direction haussière.</li>
+<li>Une hausse reposant principalement sur les grandes capitalisations.</li>
+<li>Une augmentation du VIX alors que les principaux indices progressent.</li>
+<li>Un leadership défensif malgré des indices haussiers.</li>
+<li>Une backwardation du VIX révélant une tension de court terme.</li>
+<li>Une détérioration du crédit alors que les indices sont haussiers.</li>
+<li>Une prime de variance négative dans un marché haussier.</li>
+<li>Une situation de peur extrême sur le Fear &amp; Greed.</li>
+</ul>
+<p>Tous ces éléments ne signalent pas nécessairement un retournement immédiat. Ils constituent des alertes qui méritent une investigation supplémentaire.</p>
+<h3 id="pourquoi-la-peur-extreme-merite-une-attention-particuliere">Pourquoi la peur extrême mérite une attention particulière ?<a class="headerlink" href="#pourquoi-la-peur-extreme-merite-une-attention-particuliere" title="Permanent link">&para;</a></h3>
+<p>Un sentiment de peur extrême peut accompagner une phase de capitulation.</p>
+<p>Les investisseurs réduisent leurs positions, les ventes s'accélèrent et la volatilité peut augmenter fortement.</p>
+<p>Mais il faut faire attention à un piège classique : <span class="text-keyword">un marché très pessimiste n'est pas automatiquement un marché qui a terminé de baisser.</span></p>
+<p>La peur extrême devient particulièrement intéressante lorsque d'autres signaux commencent à s'améliorer : stabilisation des cours, reprise de la largeur du marché, diminution de la volatilité ou retour des acheteurs.</p>
+<p>C'est la convergence de plusieurs informations qui peut faire émerger une véritable opportunité.</p>
+<h2 id="le-calcul-du-regime-final-la-logique-decisionnelle">Le calcul du régime final : la logique décisionnelle<a class="headerlink" href="#le-calcul-du-regime-final-la-logique-decisionnelle" title="Permanent link">&para;</a></h2>
+<p>Le régime de marché affiché dans le bandeau supérieur n'est pas obtenu en additionnant les cinq piliers du Briefing.</p>
+<p><span class="text-keyword">TradingInPython utilise trois piliers décisionnels et deux piliers complémentaires.</span></p>
+<p>Les trois piliers décisionnels sont :</p>
+<ul>
+<li><span class="text-keyword">Direction (D)</span> : orientation générale des grands indices.</li>
+<li><span class="text-keyword">Participation (P)</span> : qualité de la participation des actions au mouvement.</li>
+<li><span class="text-keyword">Risque (R)</span> : niveau de tension sur les marchés financiers.</li>
+</ul>
+<p>Chacun reçoit une note :</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Note</th>
+<th>Signification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">-1</td>
+<td>Défavorable</td>
+</tr>
+<tr>
+<td style="text-align: right;">0</td>
+<td>Neutre ou intermédiaire</td>
+</tr>
+<tr>
+<td style="text-align: right;">+1</td>
+<td>Favorable</td>
+</tr>
+</tbody>
+</table>
+<p>Les deux autres piliers, Leadership et Catalyseurs, ne participent pas directement au calcul du régime. Ils servent à nuancer le diagnostic et à adapter le plan de jeu.</p>
+<h3 id="une-decision-en-deux-temps">Une décision en deux temps<a class="headerlink" href="#une-decision-en-deux-temps" title="Permanent link">&para;</a></h3>
+<p>Le programme examine d'abord la direction générale du marché.</p>
+<p>C'est le point de départ de toute la logique.</p>
+<p><span class="text-keyword">Premier cas : la direction est haussière (D = +1).</span></p>
+<p>Le marché est orienté positivement. Le programme cherche alors à savoir si cette hausse est suffisamment solide.</p>
+<table>
+<thead>
+<tr>
+<th>Participation</th>
+<th>Risque</th>
+<th>Régime final</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Large (+1)</td>
+<td>Calme (+1)</td>
+<td><span class="text-keyword">HAUSSIER SAIN</span></td>
+</tr>
+<tr>
+<td>Large (+1)</td>
+<td>Vigilance (0)</td>
+<td><span class="text-keyword">HAUSSIER SAIN</span></td>
+</tr>
+<tr>
+<td>Large (+1)</td>
+<td>Tendu (-1)</td>
+<td><span class="text-keyword">HAUSSIER À CONFIRMER</span></td>
+</tr>
+<tr>
+<td>Mitigée (0)</td>
+<td>Quelconque</td>
+<td><span class="text-keyword">HAUSSIER À CONFIRMER</span></td>
+</tr>
+<tr>
+<td>Étroite (-1)</td>
+<td>Quelconque</td>
+<td><span class="text-keyword">HAUSSIER ÉTROIT</span></td>
+</tr>
+</tbody>
+</table>
+<p>La logique est simple :</p>
+<ul>
+<li>Une hausse accompagnée d'une large participation et d'un risque maîtrisé est considérée comme saine.</li>
+<li>Une hausse dont la participation est mitigée, ou dont le risque est tendu, nécessite des confirmations.</li>
+<li>Une hausse avec une participation étroite est considérée comme fragile, quelle que soit la note du risque.</li>
+</ul>
+<p><span class="text-keyword">Deuxième cas : la direction est baissière (D = -1).</span></p>
+<p>Le programme cherche maintenant à distinguer une simple correction d'une situation de stress plus importante.</p>
+<table>
+<thead>
+<tr>
+<th>Participation</th>
+<th>Risque</th>
+<th>Stress extrême</th>
+<th>Régime final</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Étroite (-1)</td>
+<td>Quelconque</td>
+<td>Oui</td>
+<td><span class="text-keyword">CAPITULATION POSSIBLE</span></td>
+</tr>
+<tr>
+<td>Quelconque</td>
+<td>Tendu (-1)</td>
+<td>Non</td>
+<td><span class="text-keyword">RISK-OFF</span></td>
+</tr>
+<tr>
+<td>Quelconque</td>
+<td>Calme ou vigilance</td>
+<td>Non</td>
+<td><span class="text-keyword">CORRECTION</span></td>
+</tr>
+<tr>
+<td>Autres configurations sans stress extrême</td>
+<td>Calme ou vigilance</td>
+<td>Non</td>
+<td><span class="text-keyword">CORRECTION</span></td>
+</tr>
+</tbody>
+</table>
+<p>La distinction importante concerne la capitulation.</p>
+<p>Une tendance baissière ne suffit pas pour parler de capitulation. Il faut également une participation étroite et la présence d'au moins un signal de stress extrême.</p>
+<p>Le stress extrême peut être détecté à partir de plusieurs éléments :</p>
+<ul>
+<li>VIX supérieur ou égal à 30 ;</li>
+<li>ratio VIX / VIX 3 mois supérieur ou égal à 1,05 ;</li>
+<li>CNN Fear &amp; Greed inférieur à 25 ;</li>
+<li>Put/Call total Cboe supérieur ou égal à 1,20.</li>
+</ul>
+<p>Si le risque est tendu sans réunir les conditions de capitulation, le régime devient RISK-OFF.</p>
+<p>Dans les autres cas, il reste CORRECTION.</p>
+<p><span class="text-keyword">Troisième cas : la direction est mixte (D = 0).</span></p>
+<p>C'est le cas le plus simple : le régime final devient systématiquement <span class="text-keyword">TRANSITION</span>.</p>
+<p>Même si la participation est large, ou si le risque est tendu, le programme considère qu'il n'existe pas de direction générale suffisamment affirmée pour classer le marché dans l'une des autres configurations.</p>
+<h3 id="arbre-de-decision-simplifie">Arbre de décision simplifié<a class="headerlink" href="#arbre-de-decision-simplifie" title="Permanent link">&para;</a></h3>
+<p>On peut résumer l'ensemble de la logique de la manière suivante :</p>
+<figure style="text-align: center;">
+  <a href="/images/market-dashboard/regime-décisionnel.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Briefing">
+    <img src="/images/market-dashboard/regime-décisionnel.png"/>
+  </a>
+  <figcaption><em>TradingInPython - Tableau de bord des marchés - Briefing</em></figcaption>
+</figure>
+
+<h3 id="que-se-passe-t-il-lorsquune-donnee-est-indisponible">Que se passe-t-il lorsqu'une donnée est indisponible ?<a class="headerlink" href="#que-se-passe-t-il-lorsquune-donnee-est-indisponible" title="Permanent link">&para;</a></h3>
+<p>Il existe également une règle importante dans le code.</p>
+<p>Lorsqu'un pilier ne peut pas être calculé, sa valeur est <code>None</code>. Pour la décision finale, le programme assimile cette valeur à zéro.</p>
+<p>Autrement dit, une donnée indisponible ne constitue ni un signal favorable ni un signal défavorable.</p>
+<p>Cela permet au Briefing de continuer à fonctionner même lorsque certaines sources ne répondent pas.</p>
+<p>Attention cependant : une donnée absente ne signifie pas que le marché est réellement neutre. Cela signifie simplement que le programme ne dispose pas de suffisamment d'informations pour attribuer un signal à ce pilier.</p>
+<h3 id="pourquoi-leadership-et-catalyseurs-ne-changent-ils-pas-le-regime">Pourquoi Leadership et Catalyseurs ne changent-ils pas le régime ?<a class="headerlink" href="#pourquoi-leadership-et-catalyseurs-ne-changent-ils-pas-le-regime" title="Permanent link">&para;</a></h3>
+<p>C'est un choix volontaire dans l'architecture du Briefing.</p>
+<p>Le régime doit rester fondé sur trois dimensions structurelles :</p>
+<ul>
+<li>La direction des indices.</li>
+<li>La participation du marché.</li>
+<li>Le niveau de risque.</li>
+</ul>
+<p>Le Leadership et les Catalyseurs apportent une lecture complémentaire.</p>
+<p>Par exemple, un marché peut être classé HAUSSIER SAIN tout en présentant un leadership défensif. Le régime reste haussier sain selon les trois critères décisionnels, mais l'analyste dispose d'une information supplémentaire pour modérer son exposition.</p>
+<p>De la même manière, un calendrier économique chargé ne transforme pas automatiquement un marché haussier en marché baissier. Il indique simplement que les prochaines séances nécessitent davantage de prudence.</p>
+<h3 id="application-au-briefing-du-30-novembre-2026">Application au Briefing du 30 novembre 2026<a class="headerlink" href="#application-au-briefing-du-30-novembre-2026" title="Permanent link">&para;</a></h3>
+<p>Prenons les résultats affichés dans notre exemple :</p>
+<table>
+<thead>
+<tr>
+<th>Pilier</th>
+<th>Verdict</th>
+<th style="text-align: right;">Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Direction</td>
+<td>Mixte</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Participation</td>
+<td>Mitigée</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Risque</td>
+<td>Vigilance</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Leadership</td>
+<td>Défensif</td>
+<td style="text-align: right;">-1</td>
+</tr>
+<tr>
+<td>Catalyseurs</td>
+<td>Chargé</td>
+<td style="text-align: right;">-1</td>
+</tr>
+</tbody>
+</table>
+<p>Le calcul du régime ne prend en compte que les trois premières lignes.</p>
+<ul>
+<li>Direction : 0 (Mixte)</li>
+<li>Participation : 0 (Mitigée)</li>
+<li>Risque : 0 (Vigilance)</li>
+</ul>
+<p>La règle décisionnelle est alors immédiate : lorsque la direction
+est mixte (D = 0), le régime final est automatiquement <span class="text-keyword">TRANSITION</span>.</p>
+<p>Le Leadership défensif et les Catalyseurs chargés ne modifient pas ce résultat. Ils renforcent néanmoins le diagnostic de prudence.</p>
+<p>Le plan de jeu proposé est :</p>
+<p><em>Pas de biais net : réduire la taille, rester sélectif, privilégier les niveaux clés.</em></p>
+<h3 id="a-retenir">À retenir<a class="headerlink" href="#a-retenir" title="Permanent link">&para;</a></h3>
+<p>Le régime final ne cherche pas à mesurer si tous les indicateurs sont simultanément positifs ou négatifs.</p>
+<p>Il cherche à identifier la configuration dominante du marché en donnant la priorité à trois questions :</p>
+<ol>
+<li>Dans quelle direction évoluent les grands indices ?</li>
+<li>Cette évolution est-elle partagée par une majorité de titres ?</li>
+<li>Le niveau de risque permet-il de suivre ce mouvement dans de bonnes conditions ?</li>
+</ol>
+<p><span class="text-keyword">C'est la combinaison de ces trois réponses qui détermine le régime de marché.</span></p>
+<div class="admonition danger">
+<p class="admonition-title">Donc ATTENTION</p>
+<p>Actuellement, une donnée Risque indisponible est assimilée à zéro. Ainsi, avec une direction haussière et une participation large, un risque indisponible peut conduire à HAUSSIER SAIN. Ce comportement est cohérent avec la règle de neutralisation choisie, envisager à terme un statut supplémentaire RÉGIME PROVISOIRE lorsqu'un pilier décisionnel essentiel manque. Cela éviterait de confondre absence de signal et confirmation réelle.</p>
+</div>
+<h2 id="exemple-de-lecture-que-nous-apprend-le-briefing-du-30-novembre-2026">Exemple de lecture : que nous apprend le Briefing du 30 novembre 2026 ?<a class="headerlink" href="#exemple-de-lecture-que-nous-apprend-le-briefing-du-30-novembre-2026" title="Permanent link">&para;</a></h2>
+<p>Prenons la capture d'écran affichée en haut de la page.</p>
+<p>Le régime détecté est <span class="text-keyword">TRANSITION</span>.</p>
+<p>Ce verdict mérite d'être décomposé.</p>
+<h3 id="direction-une-structure-encore-fragile">Direction : une structure encore fragile<a class="headerlink" href="#direction-une-structure-encore-fragile" title="Permanent link">&para;</a></h3>
+<p>Un seul indice sur huit est en tendance haussière au regard des MM50 et MM200.</p>
+<p>La direction est donc classée MIXTE.</p>
+<p>Cela ne signifie pas que les huit indices évoluent latéralement. Cela signifie que leur répartition ne satisfait pas les conditions nécessaires pour qualifier la tendance générale de haussière ou de baissière.</p>
+<h3 id="participation-une-amelioration-qui-reste-insuffisante">Participation : une amélioration qui reste insuffisante<a class="headerlink" href="#participation-une-amelioration-qui-reste-insuffisante" title="Permanent link">&para;</a></h3>
+<p>Seulement 38 % des titres suivis se trouvent au-dessus de leur MM50.</p>
+<p>Le pourcentage tombe à 34 % au-dessus de la MM200.</p>
+<p>Ces valeurs traduisent une structure interne encore fragile.</p>
+<p>Certains éléments sont néanmoins plus encourageants :</p>
+<ul>
+<li>214 actions en hausse contre 107 en baisse sur la séance ;</li>
+<li>progression de la largeur de marché de 9 points sur cinq séances ;</li>
+<li>avantage de 6,1 points pour l'équipondéré par rapport au pondéré ;</li>
+<li>avantage de 3 points pour les petites capitalisations par rapport aux grandes.</li>
+</ul>
+<p>Il existe donc une amélioration récente de la participation, mais elle n'est pas encore suffisante pour considérer le marché comme largement haussier.</p>
+<h3 id="risque-une-detente-partielle-mais-pas-de-retour-au-calme">Risque : une détente partielle, mais pas de retour au calme<a class="headerlink" href="#risque-une-detente-partielle-mais-pas-de-retour-au-calme" title="Permanent link">&para;</a></h3>
+<p>Le VIX se situe à 23,5, dans la zone de tension.</p>
+<p>Sa baisse de 11,9 % sur cinq séances constitue un élément positif : la volatilité se détend.</p>
+<p>Mais d'autres informations imposent de rester prudent :</p>
+<ul>
+<li>VIX / VIX 3 mois : 0,98 ;</li>
+<li>VVIX : 108 ;</li>
+<li>prime de variance : -8,5 points ;</li>
+<li>performance mensuelle relative du crédit HYG / IEF : -1,5 % ;</li>
+<li>CNN Fear &amp; Greed : 25 ;</li>
+<li>Put/Call Cboe : 0,83.</li>
+</ul>
+<p>Le verdict global reste VIGILANCE.</p>
+<p>Le drapeau de stress extrême rappelle que la peur des investisseurs doit être surveillée. Le score Fear &amp; Greed est affiché arrondi, son seuil de déclenchement est testé sur la valeur brute.</p>
+<h3 id="leadership-les-investisseurs-privilegient-les-defensifs">Leadership : les investisseurs privilégient les défensifs<a class="headerlink" href="#leadership-les-investisseurs-privilegient-les-defensifs" title="Permanent link">&para;</a></h3>
+<p>La performance moyenne des secteurs cycliques est de -1,21 % sur un mois.</p>
+<p>Celle des secteurs défensifs atteint +4,23 %.</p>
+<p>L'écart est de -5,4 points.</p>
+<p>C'est un signal défensif assez marqué.</p>
+<p>Les secteurs de la consommation de base, de l'immobilier et de la communication affichent des performances positives dans le classement, alors que la technologie et l'énergie sont particulièrement faibles.</p>
+<p>La rotation sectorielle ne confirme donc pas un environnement favorable à la prise de risque.</p>
+<h3 id="catalyseurs-un-calendrier-charge">Catalyseurs : un calendrier chargé<a class="headerlink" href="#catalyseurs-un-calendrier-charge" title="Permanent link">&para;</a></h3>
+<p>Le calendrier affiche notamment un communiqué de la Fed dans les événements de la journée, ainsi que d'autres échéances dans les jours suivants.</p>
+<p>Le pilier Catalyseurs est donc classé CHARGÉ.</p>
+<p>La présence d'un événement important augmente le risque de mouvements rapides et parfois difficiles à anticiper.</p>
+<h3 id="pourquoi-le-regime-final-est-il-transition">Pourquoi le régime final est-il TRANSITION ?<a class="headerlink" href="#pourquoi-le-regime-final-est-il-transition" title="Permanent link">&para;</a></h3>
+<p>C'est ici que l'architecture du Briefing prend tout son sens.</p>
+<p>La direction est MIXTE. Le calcul du régime aboutit donc à TRANSITION, même si les autres piliers apportent des informations complémentaires.</p>
+<p>La participation reste mitigée, le risque appelle à la vigilance, le leadership est défensif et les catalyseurs sont chargés.</p>
+<p>Le message opérationnel est clair :</p>
+<p><span class="text-keyword">Pas de biais net : réduire la taille, rester sélectif, privilégier les niveaux clés.</span></p>
+<p>Un trader n'a aucune obligation d'être constamment positionné. Savoir réduire son exposition lorsque le marché manque de cohérence est aussi une décision de trading.</p>
+<h2 id="comment-utiliser-le-briefing-dans-sa-routine-quotidienne">Comment utiliser le Briefing dans sa routine quotidienne ?<a class="headerlink" href="#comment-utiliser-le-briefing-dans-sa-routine-quotidienne" title="Permanent link">&para;</a></h2>
+<p>Il faut prendre quelques minutes chaque matin et suivre systématiquement le même ordre de lecture :</p>
+<p><span class="text-keyword">Première étape : regarder le régime de marché.</span></p>
+<p>Le bandeau donne le diagnostic initial et le plan de jeu suggéré.</p>
+<p><span class="text-keyword">Deuxième étape : vérifier la direction et la participation.</span></p>
+<p>Il faut déterminer si les indices et les actions évoluent réellement dans le même sens.</p>
+<p>Une hausse des indices avec une participation étroite n'a pas la même signification qu'une hausse accompagnée d'une majorité de titres au-dessus de leurs moyennes mobiles.</p>
+<p><span class="text-keyword">Troisième étape : contrôler le risque.</span></p>
+<p>Le VIX, le crédit et les indicateurs de sentiment permettent d'évaluer si les conditions de marché deviennent plus difficiles.</p>
+<p><span class="text-keyword">Quatrième étape : observer le leadership sectoriel.</span></p>
+<p>Il faut identifier les secteurs qui attirent les capitaux et ceux qui commencent à décrocher.</p>
+<p><span class="text-keyword">Cinquième étape : consulter les catalyseurs et les divergences.</span></p>
+<p>Avant de construire une stratégie, il faut savoir si un événement important approche et identifier les contradictions entre les différentes composantes du marché.</p>
+<p>Le Briefing constitue ainsi une première étape avant d'utiliser les autres onglets du tableau de bord : Participation, Risque, Actions, Europe, Sentiment &amp; Positionnement ou Macro.</p>
+<h2 id="conclusion-trader-le-marche-que-lon-a-pas-celui-que-lon-voudrait-avoir">Conclusion : trader le marché que l'on a, pas celui que l'on voudrait avoir<a class="headerlink" href="#conclusion-trader-le-marche-que-lon-a-pas-celui-que-lon-voudrait-avoir" title="Permanent link">&para;</a></h2>
+<p>Le Briefing a été conçu pour éviter une erreur fréquente en trading : prendre une décision à partir d'un seul graphique ou d'un seul indicateur.</p>
+<p>Le prix est important, mais il ne raconte pas toute l'histoire.</p>
+<p>La largeur du marché révèle si le mouvement est partagé. La volatilité et le crédit permettent d'évaluer les tensions. Les rotations sectorielles montrent les préférences des investisseurs. Le calendrier permet d'anticiper les moments où le marché risque de devenir plus instable.</p>
+<p>En combinant ces informations, TradingInPython propose une lecture structurée de l'environnement boursier.</p>
+<p>Il ne remplace ni l'analyse technique d'un titre, ni une stratégie de trading, ni la gestion du risque individuelle.</p>
+<p>Il répond à une question préalable :</p>
+<p><span class="text-keyword">Est-ce que les conditions générales du marché sont suffisamment favorables pour prendre des risques, ou faut-il au contraire ralentir et attendre de meilleures configurations ?</span></p>
+<p>C'est toute la philosophie de ce premier onglet : comprendre le marché avant de chercher à le battre.</p>
+<p><em>Les seuils utilisés dans le Briefing sont paramétrables et constituent des repères de travail. Les données proviennent des différentes sources exploitées par le tableau de bord, notamment Yahoo Finance, et peuvent être différées ou indisponibles. L'univers de participation dépend de la liste de suivi configurée dans TradingInPython. Ces indicateurs ne constituent pas des recommandations d'investissement.</em></p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Dernière mise à jour">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="30 novembre 2026 16:30:09 UTC"><span class="timeago" datetime="2026-11-30T16:30:09+00:00" locale="fr"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="30 novembre 2026 16:30:09 UTC">2026-11-30</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Retour en haut de la page
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 <a href="https://www.trading-et-data-analyses.com">Trading et Data Analyses</a> –  <a href="/mentions-legales/">Mentions légales</a>
+
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/SoDevLog/PyTrading" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.linkedin.com/in/bruno-raby" target="_blank" rel="noopener" title="www.linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.trading-et-data-analyses.com" target="_blank" rel="noopener" title="www.trading-et-data-analyses.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M640 64 435.8 463.2H244l85.5-165.5h-3.8C255.1 389.3 149.9 449.5 0 463.2V300.1s95.9-5.7 152.3-64.9H0V64h171.1v140.8h3.8l70-140.8h129.4v139.9h3.8L450.7 64z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="mailto:plateforme@sodevlog.com" target="_blank" rel="noopener" title="" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4l208 156a48 48 0 0 0 57.6 0l208-156c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48zM0 196v188c0 35.3 28.7 64 64 64h384c35.3 0 64-28.7 64-64V196L313.6 344.8c-34.1 25.6-81.1 25.6-115.2 0z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="/mentions-legales/" target="_blank" rel="noopener" title="" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M64 0C28.7 0 0 28.7 0 64v384c0 35.3 28.7 64 64 64h256c35.3 0 64-28.7 64-64V170.5c0-17-6.7-33.3-18.7-45.3L258.7 18.7C246.7 6.7 230.5 0 213.5 0zm261.5 176H232c-13.3 0-24-10.7-24-24V58.5z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["content.icon", "navigation.instant", "navigation.top", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Copi\u00e9 dans le presse-papier", "clipboard.copy": "Copier dans le presse-papier", "search.result.more.one": "1 de plus sur cette page", "search.result.more.other": "# de plus sur cette page", "search.result.none": "Aucun document trouv\u00e9", "search.result.one": "1 document trouv\u00e9", "search.result.other": "# documents trouv\u00e9s", "search.result.placeholder": "Taper pour d\u00e9marrer la recherche", "search.result.term.missing": "Non trouv\u00e9", "select.version": "S\u00e9lectionner la version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.f55a23d4.min.js"></script>
+      
+        <script src="../../js/timeago.min.js"></script>
+      
+        <script src="../../js/timeago_mkdocs_material.js"></script>
+      
+        <script src="../../js/glightbox.min.js"></script>
+      
+        <script src="../../js/glightbox-init.js"></script>
+      
+        <script src="../../js/clarity.js"></script>
+      
+        <script src="../../js/github-release.js"></script>
+      
+    
+  </body>
+</html>

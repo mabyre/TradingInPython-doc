@@ -58,8 +58,6 @@ Obsolète !!!
 
 ## Macro
 
-
-
 ```
 {% raw %}
 
@@ -71,3 +69,15 @@ Obsolète !!!
 - [GLightBox](https://biati-digital.github.io/glightbox/)
 
 - [PhotosWipe](<https://photoswipe.com/getting-started/> "PhotosWipe show room" )
+
+## RegEx
+
+Remplacer ```**Mon texte**``` par ```\{\{"Mon texte"|keyword}}``` :
+
+```
+\*\*(.+?)\*\*
+```
+
+```
+{\{"$1"|keyword}}
+```
