@@ -78,10 +78,10 @@ Quatre aiguilles sont superposées au cadran. Chacune représente le centre de g
 
 | Aiguille | Horizon | Ce qu'elle représente | Couleur |
 |---|---|---|---|
-| {{"6 mois" | keyword}} | 126 séances | Le leadership de fond, le « point de départ » | Gris |
-| {{"3 mois" | keyword}} | 63 séances | La tendance intermédiaire | Bleu |
-| {{"1 mois" | keyword}} | 21 séances | Le leadership récent | Orange |
-| {{"1 semaine" | keyword}} | 5 séances | Le tout dernier mouvement (bruyant) | Foncé |
+| {{"6 mois" | keyword}} (6M) | 126 séances | Le leadership de fond, le « point de départ » | gris |
+| {{"3 mois" | keyword}} (3M) | 63 séances | La tendance intermédiaire | bleu |
+| {{"1 mois" | keyword}} (1M) | 21 séances | Le leadership récent | orange |
+| {{"1 semaine" | keyword}} (1S) | 5 séances | Le tout dernier mouvement (bruyant) | foncé |
 
 L’aiguille ne pointe pas simplement vers le secteur ayant la meilleure performance. Elle résume la répartition des performances relatives de l’ensemble des secteurs : chaque secteur contribue à la direction de l’aiguille en fonction de son écart relatif et de sa position sur la roue.
 
@@ -147,13 +147,13 @@ Ce n'est {{"pas"|keyword}} la formule propriétaire JdK : c'est une approximatio
 
 ```text
 Force relative = clôture de l’ETF sectoriel / clôture du SPY
-
 RS-Ratio = 100 × MM20(Force relative) / MM100(Force relative)
-
 RS-Momentum = 100 × RS-Ratio actuel / RS-Ratio d’il y a 10 séances
 ```
 
 Il s’agit d’un calcul construit à partir des cours disponibles dans le dashboard, il ne faut pas le présenter comme une reproduction certifiée d’un outil RRG propriétaire.
+
+Correspondance entre les tikers et les [secteurs-suivis](#univers-suivi)
 
 ### Les quatre quadrants
 
@@ -268,7 +268,7 @@ Le rang est relatif aux autres secteurs disponibles : un secteur peut gagner des
 
 ### Lire la colonne Flux (proxy)
 
-C'est la **part nette du volume en dollars échangé les jours de hausse** sur 21 séances : (volume en dollars des jours de hausse − volume des jours de baisse) ÷ volume total. La jauge est pleine à ±40 %.
+C'est la {{"part nette du volume en dollars échangé les jours de hausse"|keyword}} sur 21 séances : (volume en dollars des jours de hausse − volume des jours de baisse) ÷ volume total. La jauge est pleine à ±40 %.
 
 - Positif : les échanges se concentrent sur les séances de hausse (accumulation).
 - Négatif : les échanges se concentrent sur les séances de baisse (distribution).
@@ -287,25 +287,28 @@ Les quatre cartes du bas examinent des rapports entre actifs ou paniers d’acti
 
 Chaque carte présente :
 
-- la variation du ratio sur un mois ;
-- un badge {{"RISK-ON"|keyword}} ou {{"RISK-OFF"|keyword}} ;
-- une courbe d’évolution sur six mois ;
+- {{"le grand chiffre"|keyword}} est la variation du ratio sur un mois,
+- {{"le badge"|keyword}}  {{"RISK-ON"|keyword}} ou {{"RISK-OFF"|keyword}},
+- {{"le ratio qui monte"|keyword}} signifie que le numérateur surperforme : le marché prend du risque.
+- une courbe d’évolution sur six mois,
 - une moyenne mobile à 50 séances, tracée en gris.
 
 Le ratio est considéré {{"RISK-ON"|keyword}} lorsque sa valeur actuelle est supérieure ou égale à sa moyenne mobile à 50 séances. Dans le cas contraire, il est considéré {{"RISK-OFF"|keyword}}.
 
 | Ratio | Ce qu’il compare | Lecture générale |
 |---|---|---|
-| {{"Cycliques / Défensifs (paniers)"|keyword}} | Panier équipondéré de secteurs cycliques divisé par un panier équipondéré de secteurs défensifs. | Une hausse indique une préférence relative pour les secteurs cycliques ; une baisse indique une préférence relative pour les secteurs défensifs. |
+| {{"Cycliques / Défensifs (paniers)"|keyword}} | Panier équipondéré de secteurs cycliques divisé par un panier équipondéré de secteurs défensifs. | Une hausse indique une préférence relative pour les secteurs cycliques, une baisse indique une préférence relative pour les secteurs défensifs. |
 | {{"Conso. cyclique / Conso. de base"|keyword}} | ETF `XLY` divisé par `XLP`. | Mesure la préférence relative entre consommation discrétionnaire et consommation de base. |
 | {{"Technologie / Services publics"|keyword}} | ETF `XLK` divisé par `XLU`. | Compare un secteur généralement plus sensible à la croissance et aux valorisations avec un secteur plus défensif. |
 | {{"Petites / grandes cap. (IWM / SPY)"|keyword}} | ETF Russell 2000 `IWM` divisé par ETF S&P 500 `SPY`. | Une hausse indique une meilleure dynamique relative des petites capitalisations par rapport au S&P 500. |
 
 Les paniers cycliques et défensifs sont constitués à partir des secteurs définis dans le cadran. Chaque série sectorielle est d’abord ramenée à une base commune, puis les valeurs du panier sont moyennées.
 
-Les ratios sont rebasés à {{"100"|keyword}} sur la fenêtre graphique de six mois. La courbe colorée montre le ratio ; la ligne grise représente sa moyenne mobile à 50 séances. Le pourcentage affiché en grand correspond à sa variation sur un mois, et non à sa valeur indicielle.
+Les ratios sont rebasés à {{"100"|keyword}} sur la fenêtre graphique de six mois. La courbe colorée montre le ratio, la ligne grise représente sa moyenne mobile à 50 séances. Le pourcentage affiché en grand correspond à sa variation sur un mois, et non à sa valeur indicielle.
 
-Un ratio en RISK-ON ne signifie pas automatiquement que l’ensemble du marché est haussier. Il indique seulement que le rapport considéré se situe au-dessus de sa moyenne mobile à 50 séances.
+Un ratio badgé RISK-ON ne signifie pas que l’ensemble du marché est haussier. Il indique seulement que le rapport considéré se situe au-dessus de sa moyenne mobile à 50 séances.
+
+{{"Lecture croisée :"|keyword}} Les quatre ratios sont généralement alignés. Quand ils divergent (par exemple IWM/SPY en RISK-ON mais les trois autres en RISK-OFF), le signal est ambigu et mérite de la prudence.
 
 ## Méthode de calcul et données utilisées
 
@@ -348,12 +351,12 @@ La date affichée correspond à la dernière date de cotation exploitable dans l
 
 Ces fenêtres sont exprimées en séances de marché, et non en jours calendaires.
 
-## Comment lire l’onglet dans la pratique ?
+## Comment lire la Rotation sectorielle dans la pratique ?
 
 Pour obtenir une lecture cohérente, il est préférable de ne pas isoler un seul indicateur.
 
 1. {{"Commencer par l’en-tête"|keyword}} : repérer le déplacement entre six mois et un mois, la phase actuelle et les secteurs qui dominent ou décrochent.
-2. {{"Observer le cadran"|keyword}} : vérifier si le changement de direction des aiguilles est net et si leur cohérence est élevée ou faible.
+2. {{"Observer le cadran"|keyword}} : vérifier si le changement de direction des aiguilles est net et si leur cohérence est élevée ou faible. Un arc orange est-il présent ?
 3. {{"Vérifier le RRG"|keyword}} : regarder si les secteurs gagnants sont en tête ou en reprise, et si les secteurs historiquement forts commencent à s’affaiblir.
 4. {{"Confirmer avec les rangs"|keyword}} : identifier les secteurs qui gagnent réellement des places entre les horizons de six mois et d’un mois.
 5. {{"Comparer avec les ratios"|keyword}} : déterminer si la dynamique favorise les cycliques, les défensifs, la technologie ou les petites capitalisations.

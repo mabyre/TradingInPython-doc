@@ -16,7 +16,7 @@ L'objectif n'est pas de vous transformer en analyste macroéconomique, ni de vou
 
 Si votre objectif est simplement d'utiliser TradingInPython pour analyser des actions, identifier des tendances, travailler avec Ichimoku, les moyennes mobiles, les Bollinger Bands, le MACD, le RSI ou d'autres stratégies techniques, {{"vous pouvez parfaitement passer directement aux chapitres suivants"|keyword}} :
 
-- [Stratégie de trading](../strategies/index.md)
+- [Stratégies de trading techique](../strategies/index.md)
 
 Le Tableau de bord des marchés financiers n'est pas un passage obligatoire pour utiliser les fonctionnalités essentielles de TradingInPython.
 
