@@ -41,8 +41,6 @@ La performance relative est exprimée en {{"points de pourcentage par rapport au
 
 Il ne faut pas confondre cette valeur avec la performance absolue de l’ETF : un secteur peut progresser en Bourse tout en affichant une performance relative négative s’il progresse moins que le S&P 500.
 
----
-
 ## Le cadran de rotation sectorielle
 
 Le cadran de gauche place les onze secteurs sur une roue organisée selon une lecture simplifiée du cycle économique. L’ordre de lecture est {{"horaire"|keyword}}.
