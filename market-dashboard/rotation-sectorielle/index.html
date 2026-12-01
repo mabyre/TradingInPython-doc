@@ -846,9 +846,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#comment-lire-longlet-dans-la-pratique" class="md-nav__link">
+  <a href="#comment-lire-la-rotation-sectorielle-dans-la-pratique" class="md-nav__link">
     <span class="md-ellipsis">
-      Comment lire l’onglet dans la pratique ?
+      Comment lire la Rotation sectorielle dans la pratique ?
     </span>
   </a>
   
@@ -2602,9 +2602,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#comment-lire-longlet-dans-la-pratique" class="md-nav__link">
+  <a href="#comment-lire-la-rotation-sectorielle-dans-la-pratique" class="md-nav__link">
     <span class="md-ellipsis">
-      Comment lire l’onglet dans la pratique ?
+      Comment lire la Rotation sectorielle dans la pratique ?
     </span>
   </a>
   
@@ -3105,7 +3105,7 @@ RS-Momentum = 100 × RS-Ratio actuel / RS-Ratio d’il y a 10 séances
 </ul>
 <p>Le rang est relatif aux autres secteurs disponibles : un secteur peut gagner des places même si sa performance absolue est négative, dès lors qu’il baisse moins que les autres.</p>
 <h3 id="lire-la-colonne-flux-proxy">Lire la colonne Flux (proxy)<a class="headerlink" href="#lire-la-colonne-flux-proxy" title="Permanent link">&para;</a></h3>
-<p>C'est la <strong>part nette du volume en dollars échangé les jours de hausse</strong> sur 21 séances : (volume en dollars des jours de hausse − volume des jours de baisse) ÷ volume total. La jauge est pleine à ±40 %.</p>
+<p>C'est la <span class="text-keyword">part nette du volume en dollars échangé les jours de hausse</span> sur 21 séances : (volume en dollars des jours de hausse − volume des jours de baisse) ÷ volume total. La jauge est pleine à ±40 %.</p>
 <ul>
 <li>Positif : les échanges se concentrent sur les séances de hausse (accumulation).</li>
 <li>Négatif : les échanges se concentrent sur les séances de baisse (distribution).</li>
@@ -3121,9 +3121,10 @@ RS-Momentum = 100 × RS-Ratio actuel / RS-Ratio d’il y a 10 séances
 <p>Les quatre cartes du bas examinent des rapports entre actifs ou paniers d’actifs. Elles complètent la lecture sectorielle en indiquant si le marché favorise plutôt les secteurs cycliques, les secteurs défensifs, la technologie ou les petites capitalisations.</p>
 <p>Chaque carte présente :</p>
 <ul>
-<li>la variation du ratio sur un mois ;</li>
-<li>un badge <span class="text-keyword">RISK-ON</span> ou <span class="text-keyword">RISK-OFF</span> ;</li>
-<li>une courbe d’évolution sur six mois ;</li>
+<li><span class="text-keyword">le grand chiffre</span> est la variation du ratio sur un mois,</li>
+<li><span class="text-keyword">le badge</span>  <span class="text-keyword">RISK-ON</span> ou <span class="text-keyword">RISK-OFF</span>,</li>
+<li><span class="text-keyword">le ratio qui monte</span> signifie que le numérateur surperforme : le marché prend du risque.</li>
+<li>une courbe d’évolution sur six mois,</li>
 <li>une moyenne mobile à 50 séances, tracée en gris.</li>
 </ul>
 <p>Le ratio est considéré <span class="text-keyword">RISK-ON</span> lorsque sa valeur actuelle est supérieure ou égale à sa moyenne mobile à 50 séances. Dans le cas contraire, il est considéré <span class="text-keyword">RISK-OFF</span>.</p>
@@ -3139,7 +3140,7 @@ RS-Momentum = 100 × RS-Ratio actuel / RS-Ratio d’il y a 10 séances
 <tr>
 <td><span class="text-keyword">Cycliques / Défensifs (paniers)</span></td>
 <td>Panier équipondéré de secteurs cycliques divisé par un panier équipondéré de secteurs défensifs.</td>
-<td>Une hausse indique une préférence relative pour les secteurs cycliques ; une baisse indique une préférence relative pour les secteurs défensifs.</td>
+<td>Une hausse indique une préférence relative pour les secteurs cycliques, une baisse indique une préférence relative pour les secteurs défensifs.</td>
 </tr>
 <tr>
 <td><span class="text-keyword">Conso. cyclique / Conso. de base</span></td>
@@ -3159,8 +3160,9 @@ RS-Momentum = 100 × RS-Ratio actuel / RS-Ratio d’il y a 10 séances
 </tbody>
 </table>
 <p>Les paniers cycliques et défensifs sont constitués à partir des secteurs définis dans le cadran. Chaque série sectorielle est d’abord ramenée à une base commune, puis les valeurs du panier sont moyennées.</p>
-<p>Les ratios sont rebasés à <span class="text-keyword">100</span> sur la fenêtre graphique de six mois. La courbe colorée montre le ratio ; la ligne grise représente sa moyenne mobile à 50 séances. Le pourcentage affiché en grand correspond à sa variation sur un mois, et non à sa valeur indicielle.</p>
-<p>Un ratio en RISK-ON ne signifie pas automatiquement que l’ensemble du marché est haussier. Il indique seulement que le rapport considéré se situe au-dessus de sa moyenne mobile à 50 séances.</p>
+<p>Les ratios sont rebasés à <span class="text-keyword">100</span> sur la fenêtre graphique de six mois. La courbe colorée montre le ratio, la ligne grise représente sa moyenne mobile à 50 séances. Le pourcentage affiché en grand correspond à sa variation sur un mois, et non à sa valeur indicielle.</p>
+<p>Un ratio badgé RISK-ON ne signifie pas que l’ensemble du marché est haussier. Il indique seulement que le rapport considéré se situe au-dessus de sa moyenne mobile à 50 séances.</p>
+<p><span class="text-keyword">Lecture croisée :</span> Les quatre ratios sont généralement alignés. Quand ils divergent (par exemple IWM/SPY en RISK-ON mais les trois autres en RISK-OFF), le signal est ambigu et mérite de la prudence.</p>
 <h2 id="methode-de-calcul-et-donnees-utilisees">Méthode de calcul et données utilisées<a class="headerlink" href="#methode-de-calcul-et-donnees-utilisees" title="Permanent link">&para;</a></h2>
 <h3 id="univers-suivi">Univers suivi<a class="headerlink" href="#univers-suivi" title="Permanent link">&para;</a></h3>
 <p>Le rapport utilise les onze ETF sectoriels SPDR suivants :</p>
@@ -3251,11 +3253,11 @@ RS-Momentum = 100 × RS-Ratio actuel / RS-Ratio d’il y a 10 séances
 </tbody>
 </table>
 <p>Ces fenêtres sont exprimées en séances de marché, et non en jours calendaires.</p>
-<h2 id="comment-lire-longlet-dans-la-pratique">Comment lire l’onglet dans la pratique ?<a class="headerlink" href="#comment-lire-longlet-dans-la-pratique" title="Permanent link">&para;</a></h2>
+<h2 id="comment-lire-la-rotation-sectorielle-dans-la-pratique">Comment lire la Rotation sectorielle dans la pratique ?<a class="headerlink" href="#comment-lire-la-rotation-sectorielle-dans-la-pratique" title="Permanent link">&para;</a></h2>
 <p>Pour obtenir une lecture cohérente, il est préférable de ne pas isoler un seul indicateur.</p>
 <ol>
 <li><span class="text-keyword">Commencer par l’en-tête</span> : repérer le déplacement entre six mois et un mois, la phase actuelle et les secteurs qui dominent ou décrochent.</li>
-<li><span class="text-keyword">Observer le cadran</span> : vérifier si le changement de direction des aiguilles est net et si leur cohérence est élevée ou faible.</li>
+<li><span class="text-keyword">Observer le cadran</span> : vérifier si le changement de direction des aiguilles est net et si leur cohérence est élevée ou faible. Un arc orange est-il présent ?</li>
 <li><span class="text-keyword">Vérifier le RRG</span> : regarder si les secteurs gagnants sont en tête ou en reprise, et si les secteurs historiquement forts commencent à s’affaiblir.</li>
 <li><span class="text-keyword">Confirmer avec les rangs</span> : identifier les secteurs qui gagnent réellement des places entre les horizons de six mois et d’un mois.</li>
 <li><span class="text-keyword">Comparer avec les ratios</span> : déterminer si la dynamique favorise les cycliques, les défensifs, la technologie ou les petites capitalisations.</li>
@@ -3307,7 +3309,7 @@ RS-Momentum = 100 × RS-Ratio actuel / RS-Ratio d’il y a 10 séances
     <span class="md-icon" title="Dernière mise à jour">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="1 décembre 2026 11:37:46 UTC"><span class="timeago" datetime="2026-12-01T11:37:46+00:00" locale="fr"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="1 décembre 2026 11:37:46 UTC">2026-12-01</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="1 décembre 2026 11:41:57 UTC"><span class="timeago" datetime="2026-12-01T11:41:57+00:00" locale="fr"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="1 décembre 2026 11:41:57 UTC">2026-12-01</span>
   </span>
 
     
