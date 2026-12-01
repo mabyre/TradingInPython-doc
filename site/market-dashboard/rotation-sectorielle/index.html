@@ -1,0 +1,3446 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Plateforme open software de trading algorithmique des marchés financiers, stratégies de trading, outils d'analyse technique et ressources pour les traders.">
+      
+      
+        <meta name="author" content="SoDevLog">
+      
+      
+        <link rel="canonical" href="https://trading-in-python.sodevlog.com/market-dashboard/rotation-sectorielle/">
+      
+      
+        <link rel="prev" href="../briefing/">
+      
+      
+        <link rel="next" href="../../strategies/">
+      
+      
+      <link rel="icon" href="../../images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.23">
+    
+    
+      
+        <title>Rotation sectorielle - TradingInPython - Plateforme de trading pour l'analyse technique</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.84d31ad4.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/timeago.css">
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+      <link rel="stylesheet" href="../../css/glightbox.min.css">
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="../../css/summary.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rotation sectorielle - TradingInPython - Plateforme de trading pour l&#39;analyse technique">
+<meta property="og:site_name" content="TradingInPython - Plateforme de trading pour l&#39;analyse technique">
+
+
+<meta property="og:description" content="Plateforme open software de trading algorithmique des marchés financiers, stratégies de trading, outils d&#39;analyse technique et ressources pour les traders.">
+
+
+
+<meta property="og:url" content="https://trading-in-python.sodevlog.com/market-dashboard/rotation-sectorielle/">
+
+
+
+
+
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Rotation sectorielle - TradingInPython - Plateforme de trading pour l&#39;analyse technique">
+
+
+<meta name="twitter:description" content="Plateforme open software de trading algorithmique des marchés financiers, stratégies de trading, outils d&#39;analyse technique et ressources pour les traders.">
+
+
+
+
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#rotation-sectorielle" class="md-skip">
+          Aller au contenu
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../.." title="TradingInPython - Plateforme de trading pour l&#39;analyse technique" class="md-header__button md-logo" aria-label="TradingInPython - Plateforme de trading pour l'analyse technique" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m16 11.78 4.24-7.33 1.73 1-5.23 9.05-6.51-3.75L5.46 19H22v2H2V3h2v14.54L9.5 8z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            TradingInPython - Plateforme de trading pour l'analyse technique
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Rotation sectorielle
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Rechercher" placeholder="Rechercher" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Recherche">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Partager" aria-label="Partager" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Effacer" aria-label="Effacer" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initialisation de la recherche
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/SoDevLog/PyTrading/" title="Aller au dépôt" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    TradingInPython
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="TradingInPython - Plateforme de trading pour l&#39;analyse technique" class="md-nav__button md-logo" aria-label="TradingInPython - Plateforme de trading pour l'analyse technique" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m16 11.78 4.24-7.33 1.73 1-5.23 9.05-6.51-3.75L5.46 19H22v2H2V3h2v14.54L9.5 8z"/></svg>
+
+    </a>
+    TradingInPython - Plateforme de trading pour l'analyse technique
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/SoDevLog/PyTrading/" title="Aller au dépôt" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    TradingInPython
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Accueil
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tour-rapide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Tour rapide
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trading-routine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Routine de Trading
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../recuperation-des-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Récupération des données
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../voyage-dans-le-temps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Voyager dans le temps
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gestion-liste-actions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Importer des actions à trader
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Tableau de bord des marchés
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            Tableau de bord des marchés
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Introduction
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../briefing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Briefing du matin
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Rotation sectorielle
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Rotation sectorielle
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#en-tete-synthese-de-la-rotation" class="md-nav__link">
+    <span class="md-ellipsis">
+      En-tête : synthèse de la rotation
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-cadran-de-rotation-sectorielle" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le cadran de rotation sectorielle
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le cadran de rotation sectorielle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#les-quatre-phases-du-cycle" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les quatre phases du cycle
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-secteurs-autour-de-la-roue" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les secteurs autour de la roue
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-quatre-aiguilles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les quatre aiguilles
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#la-longueur-de-laiguille-mesure-la-coherence" class="md-nav__link">
+    <span class="md-ellipsis">
+      La longueur de l’aiguille mesure la cohérence
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#larc-de-rotation" class="md-nav__link">
+    <span class="md-ellipsis">
+      L’arc de rotation
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lire-les-configurations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lire les configurations
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-graphique-rrg-relative-rotation-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le graphique RRG - Relative Rotation Graph
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le graphique RRG - Relative Rotation Graph">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#les-deux-axes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les deux axes
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-quatre-quadrants" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les quatre quadrants
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-trainees" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les traînées
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ce-quil-faut-retenir" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ce qu'il faut retenir
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lecture-de-la-rotation-les-secteurs-qui-entrent-et-qui-sortent" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lecture de la rotation : les secteurs qui entrent et qui sortent
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Lecture de la rotation : les secteurs qui entrent et qui sortent">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#capitaux-qui-entrent" class="md-nav__link">
+    <span class="md-ellipsis">
+      Capitaux qui entrent
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#capitaux-qui-sortent" class="md-nav__link">
+    <span class="md-ellipsis">
+      Capitaux qui sortent
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#la-phrase-de-synthese" class="md-nav__link">
+    <span class="md-ellipsis">
+      La phrase de synthèse
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-tableau-sectoriel-detaille" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le tableau sectoriel détaillé
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le tableau sectoriel détaillé">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#lire-les-rangs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lire les rangs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lire-la-colonne-flux-proxy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lire la colonne Flux (proxy)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#les-ratios-risk-on-risk-off" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les ratios RISK-ON / RISK-OFF
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#methode-de-calcul-et-donnees-utilisees" class="md-nav__link">
+    <span class="md-ellipsis">
+      Méthode de calcul et données utilisées
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Méthode de calcul et données utilisées">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#univers-suivi" class="md-nav__link">
+    <span class="md-ellipsis">
+      Univers suivi
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#source-et-historique" class="md-nav__link">
+    <span class="md-ellipsis">
+      Source et historique
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#horizons-utilises" class="md-nav__link">
+    <span class="md-ellipsis">
+      Horizons utilisés
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comment-lire-longlet-dans-la-pratique" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comment lire l’onglet dans la pratique ?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exemple-de-lecture-seance-du-30-novembre-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      Exemple de lecture - séance du 30 novembre 2026
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#limites-et-precautions-dinterpretation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Limites et précautions d’interprétation
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Stratégies de Trading
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            Stratégies de Trading
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Vue d'ensemble
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/ichimoku-kinko-hyo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ichimoku & Deep Learning
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/moyennes-mobiles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Moyennes Mobiles
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/analyse-pression-volumique/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Analyse de la pression Volumique
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_5" id="__nav_8_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Bandes de Bollinger
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_5">
+            <span class="md-nav__icon md-icon"></span>
+            Bandes de Bollinger
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/bollinger-bands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Vue d'ensemble
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/bollinger-bands/bollinger-bands-ftma/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Bandes de Bollinger FTMA
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/bollinger-bands/bollinger-bands-ftma-trading/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Trader avec les FTMA Bolls
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/bollinger-bands/bollinger-bands-double/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Doubles Bandes de Bollinger
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/bollinger-bands/bollinger-bands-ftma-histogramme/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Bandes de Bollinger FTMA + histogramme
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/intraday-vwap-stoch/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Intraday VWAP + Stoch
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/stop-and-reverse-parabolic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Stop & Reverse Parabolic SAR
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/fractales-bill-williams/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Fractales de Bill Williams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/gator-alligator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Gator Alligator Bill Williams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/kalman-filter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Filtre de Kalman
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/prediction-keras-ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Prédiction IA (Keras/Tensorflow/JAX)
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/smart-money-concept/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Smart Money Concept ICT
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../screeners/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Création des Screeners
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../heatmap-screener/heatmaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Cartes de Chaleurs & Performances
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Monitorer les marchés financiers
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            Monitorer les marchés financiers
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../monitor-alerts/monitor-stock-market/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Moniteur d'alertes
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../monitor-alerts/alertes-trading-techniques/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Alertes Indicateurs Techniques
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../monitor-alerts/alertes-canal-graphique/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Alertes Canal Graphique
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../market-calendar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Calendrier des marchés financiers
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../portfolio-manager/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Gestionnaire de Portefeuilles
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14" >
+        
+          
+          <label class="md-nav__link" for="__nav_14" id="__nav_14_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Interpréteur de Scripts Python
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14">
+            <span class="md-nav__icon md-icon"></span>
+            Interpréteur de Scripts Python
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../script-interpreter/interface/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Comment utiliser l'interpréteur de scripts
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../script-interpreter/financial-analysis-scripts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Scripts d'analyse financière
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../back-testing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Backtesting
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_16" >
+        
+          
+          <label class="md-nav__link" for="__nav_16" id="__nav_16_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Dessiner sur les Graphes
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_16_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_16">
+            <span class="md-nav__icon md-icon"></span>
+            Dessiner sur les Graphes
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../draw-on-charts/navigate-on-charts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Naviguer dans le graphique
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../draw-on-charts/draw-trend-lines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Tracer des tendances
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../draw-on-charts/annote-price-date/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Annoter des prix et des dates
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../draw-on-charts/annotate-charts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Annoter les graphes
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_17" >
+        
+          
+          <label class="md-nav__link" for="__nav_17" id="__nav_17_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Interface & Configuration
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_17_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_17">
+            <span class="md-nav__icon md-icon"></span>
+            Interface & Configuration
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interface-configuration/styles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Styles
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interface-configuration/ui-configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Configuration & Settings
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interface-configuration/windows-management/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Gestion automatisée des fenêtres
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interface-configuration/dark-mode/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Mode sombre (dark mode)
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interface-configuration/console-bottom-right/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Console en bas à droite
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../open-software/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Open Software & Logiciel
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tradinginpython-vs-tradingview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    TradingInPython vs TradingView
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_20" >
+        
+          
+          <label class="md-nav__link" for="__nav_20" id="__nav_20_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Notes
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_20_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_20">
+            <span class="md-nav__icon md-icon"></span>
+            Notes
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/images/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Images
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/titres/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Titres
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/notes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Notes
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/colors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Colors
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/syntaxe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Syntaxe
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/glossaire/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Glossaire
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/tooltips/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Tooltips
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tests/material/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Material
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../indicators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Indicateurs Techniques
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../glossaire/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Glossaire
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../support-faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Support & FAQ
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mentions-legales/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Mentions légales
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#en-tete-synthese-de-la-rotation" class="md-nav__link">
+    <span class="md-ellipsis">
+      En-tête : synthèse de la rotation
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-cadran-de-rotation-sectorielle" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le cadran de rotation sectorielle
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le cadran de rotation sectorielle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#les-quatre-phases-du-cycle" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les quatre phases du cycle
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-secteurs-autour-de-la-roue" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les secteurs autour de la roue
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-quatre-aiguilles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les quatre aiguilles
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#la-longueur-de-laiguille-mesure-la-coherence" class="md-nav__link">
+    <span class="md-ellipsis">
+      La longueur de l’aiguille mesure la cohérence
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#larc-de-rotation" class="md-nav__link">
+    <span class="md-ellipsis">
+      L’arc de rotation
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lire-les-configurations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lire les configurations
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-graphique-rrg-relative-rotation-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le graphique RRG - Relative Rotation Graph
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le graphique RRG - Relative Rotation Graph">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#les-deux-axes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les deux axes
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-quatre-quadrants" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les quatre quadrants
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-trainees" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les traînées
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ce-quil-faut-retenir" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ce qu'il faut retenir
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lecture-de-la-rotation-les-secteurs-qui-entrent-et-qui-sortent" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lecture de la rotation : les secteurs qui entrent et qui sortent
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Lecture de la rotation : les secteurs qui entrent et qui sortent">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#capitaux-qui-entrent" class="md-nav__link">
+    <span class="md-ellipsis">
+      Capitaux qui entrent
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#capitaux-qui-sortent" class="md-nav__link">
+    <span class="md-ellipsis">
+      Capitaux qui sortent
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#la-phrase-de-synthese" class="md-nav__link">
+    <span class="md-ellipsis">
+      La phrase de synthèse
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-tableau-sectoriel-detaille" class="md-nav__link">
+    <span class="md-ellipsis">
+      Le tableau sectoriel détaillé
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le tableau sectoriel détaillé">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#lire-les-rangs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lire les rangs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lire-la-colonne-flux-proxy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lire la colonne Flux (proxy)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#les-ratios-risk-on-risk-off" class="md-nav__link">
+    <span class="md-ellipsis">
+      Les ratios RISK-ON / RISK-OFF
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#methode-de-calcul-et-donnees-utilisees" class="md-nav__link">
+    <span class="md-ellipsis">
+      Méthode de calcul et données utilisées
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Méthode de calcul et données utilisées">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#univers-suivi" class="md-nav__link">
+    <span class="md-ellipsis">
+      Univers suivi
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#source-et-historique" class="md-nav__link">
+    <span class="md-ellipsis">
+      Source et historique
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#horizons-utilises" class="md-nav__link">
+    <span class="md-ellipsis">
+      Horizons utilisés
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comment-lire-longlet-dans-la-pratique" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comment lire l’onglet dans la pratique ?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exemple-de-lecture-seance-du-30-novembre-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      Exemple de lecture - séance du 30 novembre 2026
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#limites-et-precautions-dinterpretation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Limites et précautions d’interprétation
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="rotation-sectorielle">Rotation sectorielle<a class="headerlink" href="#rotation-sectorielle" title="Permanent link">&para;</a></h1>
+<p>Pour être capable de répondre à la question :</p>
+<p><span class="text-keyword">Quels sont les secteurs du marché qui prennent le leadership, et lesquels le perdent ?</span></p>
+<p>Il compare les onze ETF sectoriels SPDR au S&amp;P 500 (<code>SPY</code>) sur plusieurs horizons, puis rassemble les résultats dans quatre lectures complémentaires :</p>
+<table>
+<thead>
+<tr>
+<th>Bloc</th>
+<th>Ce qu'il montre</th>
+<th>Question à se poser</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="text-keyword">Cadran</span></td>
+<td>Le centre de gravité de la surperformance, à 4 horizons</td>
+<td>Où est le leadership, et a-t-il bougé ?</td>
+</tr>
+<tr>
+<td><span class="text-keyword">RRG</span></td>
+<td>Force relative et accélération de chaque secteur</td>
+<td>Qui monte, qui s'essouffle ?</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Lecture + tableau</span></td>
+<td>Gains et pertes de rang, écarts chiffrés, flux</td>
+<td>Qui entre, qui sort, avec quelle ampleur ?</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Ratios</span></td>
+<td>Cycliques contre défensifs, grandes contre petites capitalisations</td>
+<td>Le marché prend-il ou réduit-il le risque ?</td>
+</tr>
+</tbody>
+</table>
+<p><span class="text-keyword">Principe fondateur : tout est relatif.</span> Un secteur « surperforme » quand il fait mieux que le S&amp;P 500, pas quand il monte. Un secteur peut baisser de 2 % et surperformer si le marché perd 5 %.</p>
+<p>L’objectif est de donner une lecture transversale de la dynamique sectorielle. Plusieurs éléments du rapport sont des indicateurs de prix ou des approximations.</p>
+<figure style="text-align: center;">
+  <a href="/images/market-dashboard/rotation-sectorielle-entête.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Rotation sectorielle">
+    <img src="/images/market-dashboard/rotation-sectorielle-entête.png"/>
+  </a>
+  <figcaption><em>TradingInPython - Tableau de bord des marchés - Rotation sectorielle</em></figcaption>
+</figure>
+
+<h2 id="en-tete-synthese-de-la-rotation">En-tête : synthèse de la rotation<a class="headerlink" href="#en-tete-synthese-de-la-rotation" title="Permanent link">&para;</a></h2>
+<p>La partie supérieure indique le nombre d’ETF sectoriels retenus, l’indice de référence, la date de la dernière séance disponible et la source des données.</p>
+<p>Quatre informations sont ensuite mises en avant :</p>
+<table>
+<thead>
+<tr>
+<th>Indication</th>
+<th>Signification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="text-keyword">Rotation 6M → 1M</span></td>
+<td>Secteur vers lequel pointe le cadran à 6 mois, puis secteur vers lequel il pointe à 1 mois. Cette comparaison résume le déplacement récent du leadership.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Phase (1M)</span></td>
+<td>Phase du cycle économique associée au secteur désigné par l’aiguille à 1 mois.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Leader 1M</span></td>
+<td>Secteur dont la performance relative sur un mois est la meilleure parmi les ETF disponibles.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Dernier 1M</span></td>
+<td>Secteur dont la performance relative sur un mois est la moins bonne.</td>
+</tr>
+</tbody>
+</table>
+<p>La performance relative est exprimée en <span class="text-keyword">points de pourcentage par rapport au S&amp;P 500</span>. Par exemple, <code>+5,0</code> signifie que le secteur a fait environ cinq points de mieux que le <code>SPY</code> sur la période considérée. Une valeur négative signifie qu’il a sous-performé le S&amp;P 500.</p>
+<p>Il ne faut pas confondre cette valeur avec la performance absolue de l’ETF : un secteur peut progresser en Bourse tout en affichant une performance relative négative s’il progresse moins que le S&amp;P 500.</p>
+<hr />
+<h2 id="le-cadran-de-rotation-sectorielle">Le cadran de rotation sectorielle<a class="headerlink" href="#le-cadran-de-rotation-sectorielle" title="Permanent link">&para;</a></h2>
+<p>Le cadran de gauche place les onze secteurs sur une roue organisée selon une lecture simplifiée du cycle économique. L’ordre de lecture est <span class="text-keyword">horaire</span>.</p>
+<h3 id="les-quatre-phases-du-cycle">Les quatre phases du cycle<a class="headerlink" href="#les-quatre-phases-du-cycle" title="Permanent link">&para;</a></h3>
+<ul>
+<li><span class="text-keyword">Les secteurs sont rangés dans l'ordre du cycle économique, dans le sens horaire.</span> Début de cycle en bas à gauche, milieu de cycle en haut, fin de cycle à droite, défensifs en bas.</li>
+<li><span class="text-keyword">La bande extérieure</span> est colorée par phase :</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Secteurs</th>
+<th>Couleur du cadran</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="text-keyword">Début de cycle</span></td>
+<td>Finance, Consommation cyclique, Immobilier</td>
+<td>Bleu</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Milieu de cycle</span></td>
+<td>Industrie, Technologie, Communication</td>
+<td>Vert</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Fin de cycle</span></td>
+<td>Matériaux, Énergie</td>
+<td>Orange</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Défensif</span></td>
+<td>Consommation de base, Santé, Services publics</td>
+<td>Rouge</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><span class="text-keyword">L'anneau intérieur</span> est la "carte de chaleur" à 1 mois. Le chiffre dans chaque case est l'écart en points contre SPY. Vert = surperforme, rouge = sous-performe. Plus la couleur est intense, plus l'écart est grand (l'échelle s'adapte au plus grand écart du moment).</li>
+</ul>
+<p>Cette répartition est une convention de lecture inspirée de modèles de rotation sectorielle. Elle simplifie la réalité : les secteurs ne passent pas mécaniquement d’une phase à l’autre et leur comportement dépend aussi des taux, de l’inflation, des bénéfices, des valorisations et des événements propres aux entreprises.</p>
+<h3 id="les-secteurs-autour-de-la-roue">Les secteurs autour de la roue<a class="headerlink" href="#les-secteurs-autour-de-la-roue" title="Permanent link">&para;</a></h3>
+<p>Chaque secteur occupe une portion du cadran. La couleur de son segment indique sa performance relative sur l’horizon sélectionné pour le cadran, actuellement <span class="text-keyword">un mois</span> :</p>
+<ul>
+<li><span class="text-keyword">Vert</span> : performance supérieure à celle du S&amp;P 500 ;</li>
+<li><span class="text-keyword">Rouge</span> : performance inférieure à celle du S&amp;P 500 ;</li>
+<li><span class="text-keyword">Intensité de la couleur</span> : importance de l’écart relatif ;</li>
+<li><span class="text-keyword">Valeur inscrite dans le segment</span> : écart de performance relative, en points.</li>
+</ul>
+<p>La bande colorée située à l’extérieur du cadran ne représente pas la performance : elle rappelle la phase de cycle attribuée au secteur.</p>
+<h3 id="les-quatre-aiguilles">Les quatre aiguilles<a class="headerlink" href="#les-quatre-aiguilles" title="Permanent link">&para;</a></h3>
+<p>Quatre aiguilles sont superposées au cadran. Chacune représente le centre de gravité de la surperformance relative des secteurs pour un horizon différent.</p>
+<table>
+<thead>
+<tr>
+<th>Aiguille</th>
+<th>Horizon</th>
+<th>Ce qu'elle représente</th>
+<th>Couleur</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="text-keyword">6 mois</span></td>
+<td>126 séances</td>
+<td>Le leadership de fond, le « point de départ »</td>
+<td>Gris</td>
+</tr>
+<tr>
+<td><span class="text-keyword">3 mois</span></td>
+<td>63 séances</td>
+<td>La tendance intermédiaire</td>
+<td>Bleu</td>
+</tr>
+<tr>
+<td><span class="text-keyword">1 mois</span></td>
+<td>21 séances</td>
+<td>Le leadership récent</td>
+<td>Orange</td>
+</tr>
+<tr>
+<td><span class="text-keyword">1 semaine</span></td>
+<td>5 séances</td>
+<td>Le tout dernier mouvement (bruyant)</td>
+<td>Foncé</td>
+</tr>
+</tbody>
+</table>
+<p>L’aiguille ne pointe pas simplement vers le secteur ayant la meilleure performance. Elle résume la répartition des performances relatives de l’ensemble des secteurs : chaque secteur contribue à la direction de l’aiguille en fonction de son écart relatif et de sa position sur la roue.</p>
+<p>Le secteur indiqué à côté de chaque horizon est le secteur dont la position angulaire est la plus proche de celle de l’aiguille.</p>
+<h3 id="la-longueur-de-laiguille-mesure-la-coherence">La longueur de l’aiguille mesure la cohérence<a class="headerlink" href="#la-longueur-de-laiguille-mesure-la-coherence" title="Permanent link">&para;</a></h3>
+<p>La longueur de l’aiguille représente la <span class="text-keyword">cohérence</span> du leadership sectoriel :</p>
+<ul>
+<li>une aiguille longue indique que les écarts relatifs se concentrent davantage dans une même direction du cadran,</li>
+<li>une aiguille courte indique un leadership plus diffus, avec des contributions sectorielles qui se compensent davantage.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Cohérence (indicatif)</th>
+<th>Lecture</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plus de 50 %</td>
+<td>Leadership net : l'argent est concentré sur une zone du cycle</td>
+</tr>
+<tr>
+<td>25 à 50 %</td>
+<td>Leadership présent mais partagé</td>
+</tr>
+<tr>
+<td>Moins de 25 %</td>
+<td>Leadership diffus : le marché est sans thème dominant, l'angle est peu fiable</td>
+</tr>
+</tbody>
+</table>
+<p>La cohérence est affichée en pourcentage. Une valeur élevée rend la direction de l’aiguille plus lisible, une valeur faible invite à interpréter le secteur pointé avec davantage de prudence.</p>
+<h3 id="larc-de-rotation">L’arc de rotation<a class="headerlink" href="#larc-de-rotation" title="Permanent link">&para;</a></h3>
+<p>L’arc orange relie l’aiguille <span class="text-keyword">6 mois</span> à l’aiguille <span class="text-keyword">1 mois</span>. Il permet de visualiser le déplacement du leadership entre un horizon lent et un horizon plus court.</p>
+<table>
+<thead>
+<tr>
+<th>Sens de l'arc</th>
+<th>Interprétation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="text-keyword">Horaire</span></td>
+<td>Le marché valorise une phase <span class="text-keyword">plus avancée</span> du cycle (par exemple milieu → fin de cycle, ou fin de cycle → défensif)</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Antihoraire</span></td>
+<td>Retour vers une phase <span class="text-keyword">plus précoce</span> (par exemple défensif → début de cycle)</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Pas d'arc</span> inférieur à 15°</td>
+<td>Pas de rotation nette : le leadership est stable</td>
+</tr>
+</tbody>
+</table>
+<p>La rotation affichée est une comparaison entre les centres de gravité des performances relatives à six mois et à un mois. Elle ne constitue pas une observation directe des flux monétaires entre les fonds.</p>
+<h3 id="lire-les-configurations">Lire les configurations<a class="headerlink" href="#lire-les-configurations" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Ce que vous voyez</th>
+<th>Interprétation probable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Les 4 aiguilles groupées, longues</td>
+<td>Tendance de leadership stable et installée</td>
+</tr>
+<tr>
+<td>6M sur les cycliques, 1M qui glisse vers les défensifs</td>
+<td>Rotation défensive : prudence croissante du marché</td>
+</tr>
+<tr>
+<td>6M sur les défensifs, 1M vers début de cycle</td>
+<td>Rotation de reprise : le marché anticipe une amélioration</td>
+</tr>
+<tr>
+<td>1S à l'opposé des trois autres</td>
+<td>Mouvement très récent, à confirmer (souvent un simple rebond ou une prise de bénéfices)</td>
+</tr>
+<tr>
+<td>Toutes les aiguilles courtes</td>
+<td>Marché sans thème : méfiez-vous des conclusions</td>
+</tr>
+<tr>
+<td>Aiguilles qui s'éventaillent dans le sens horaire de 6M à 1S</td>
+<td>Rotation en cours et qui s'accélère</td>
+</tr>
+</tbody>
+</table>
+<h2 id="le-graphique-rrg-relative-rotation-graph">Le graphique RRG - Relative Rotation Graph<a class="headerlink" href="#le-graphique-rrg-relative-rotation-graph" title="Permanent link">&para;</a></h2>
+<p>Le graphique compare la force relative de chaque secteur au S&amp;P 500 et l’évolution récente de cette force. Chaque point terminal est identifié par le symbole de l’ETF sectoriel.</p>
+<h3 id="les-deux-axes">Les deux axes<a class="headerlink" href="#les-deux-axes" title="Permanent link">&para;</a></h3>
+<p>Le RRG utilise deux mesures :</p>
+<table>
+<thead>
+<tr>
+<th>Axe</th>
+<th>Formule</th>
+<th>Lecture</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="text-keyword">Horizontal : RS-Ratio</span></td>
+<td>100 × MM20 / MM100 de la force relative (secteur ÷ SPY)</td>
+<td>À droite de 100 : la force relative est au-dessus de sa tendance de fond</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Vertical : RS-Momentum</span></td>
+<td>100 × RS-Ratio / RS-Ratio d'il y a 10 séances</td>
+<td>Au-dessus de 100 : la force relative accélère</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><span class="text-keyword">Axe horizontal - RS-Ratio</span> : niveau de la force relative du secteur par rapport au S&amp;P 500 ;</li>
+<li><span class="text-keyword">Axe vertical - RS-Momentum</span> : évolution récente de cette force relative, son accélération ou son ralentissement.</li>
+</ul>
+<p>La valeur <span class="text-keyword">100</span> constitue le niveau de séparation des quadrants. Le graphique est centré sur <code>100</code> pour les deux axes.</p>
+<p>Ce n'est <span class="text-keyword">pas</span> la formule propriétaire JdK : c'est une approximation qui en reprend le principe :</p>
+<div class="highlight"><pre><span></span><code>Force relative = clôture de l’ETF sectoriel / clôture du SPY
+
+RS-Ratio = 100 × MM20(Force relative) / MM100(Force relative)
+
+RS-Momentum = 100 × RS-Ratio actuel / RS-Ratio d’il y a 10 séances
+</code></pre></div>
+<p>Il s’agit d’un calcul construit à partir des cours disponibles dans le dashboard, il ne faut pas le présenter comme une reproduction certifiée d’un outil RRG propriétaire.</p>
+<h3 id="les-quatre-quadrants">Les quatre quadrants<a class="headerlink" href="#les-quatre-quadrants" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Quadrant</th>
+<th>Couleur</th>
+<th>Condition</th>
+<th>Lecture</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="text-keyword">EN TÊTE</span></td>
+<td>vert</td>
+<td>RS-Ratio ≥ 100 et RS-Momentum ≥ 100</td>
+<td>Le secteur est plus fort que le marché, il surperforme et accélèreet sa force relative progresse. C’est la <span class="text-keyword">zone de leadership</span>.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">AFFAIBLI</span></td>
+<td>orange</td>
+<td>RS-Ratio ≥ 100 et RS-Momentum &lt; 100</td>
+<td>Le secteur reste relativement fort, il surperforme encore mais son momentum relatif ralentit : <span class="text-keyword">prise de bénéfices possible</span></td>
+</tr>
+<tr>
+<td><span class="text-keyword">EN RETARD</span></td>
+<td>rouge</td>
+<td>RS-Ratio &lt; 100 et RS-Momentum &lt; 100</td>
+<td>Le secteur est moins fort que le marché, il sous-performe et ralentit sa dynamique relative reste défavorable : <span class="text-keyword">à éviter ou à alléger</span></td>
+</tr>
+<tr>
+<td><span class="text-keyword">EN REPRISE</span></td>
+<td>bleu</td>
+<td>RS-Ratio &lt; 100 et RS-Momentum ≥ 100</td>
+<td>Le secteur reste en retrait il sous-performe mais accélère, mais sa dynamique relative s’améliore : <span class="text-keyword">retournement possible</span></td>
+</tr>
+</tbody>
+</table>
+<p>Le cycle théorique de rotation se lit ainsi :</p>
+<p><span class="text-keyword">En reprise → En tête → Affaibli → En retard → En reprise.</span></p>
+<p>Ce parcours est un modèle de lecture, pas une trajectoire obligatoire. Un secteur peut rester longtemps dans un quadrant, changer rapidement de direction ou ne pas suivre le cycle attendu.</p>
+<h3 id="les-trainees">Les traînées<a class="headerlink" href="#les-trainees" title="Permanent link">&para;</a></h3>
+<p>Chaque secteur est représenté par une traînée composée de <span class="text-keyword">sept points</span>, espacés de <span class="text-keyword">cinq séances</span> (environ 6 semaines). la traînée donne la direction et la vitesse : une traînée longue indique un mouvement rapide, une traînée courte un secteur stable, elle donne une indication de la trajectoire récente :</p>
+<ul>
+<li>une progression vers la droite traduit une amélioration de la force relative,</li>
+<li>une progression vers le haut traduit une amélioration du momentum relatif,</li>
+<li>un mouvement vers la gauche ou vers le bas traduit une détérioration de l’une de ces dimensions,</li>
+<li>une traînée qui tourne dans le sens antihoraire est une anomalie, signe d'un mouvement heurté.</li>
+</ul>
+<p>Le dernier point, plus grand et accompagné du ticker, indique la position la plus récente. Les points précédents permettent de voir d’où vient le secteur et dans quelle direction il évolue.</p>
+<p>La légende située sous le graphique indique le nombre de secteurs présents dans chacun des quatre quadrants.</p>
+<h3 id="ce-quil-faut-retenir">Ce qu'il faut retenir<a class="headerlink" href="#ce-quil-faut-retenir" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Lecture</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Secteur qui entre dans « en reprise » puis traverse vers « en tête »</td>
+<td>Meilleur signal de début de leadership</td>
+</tr>
+<tr>
+<td>Secteur « en tête » dont la traînée se courbe vers le bas</td>
+<td>Premier avertissement : le momentum faiblit avant que la performance ne se retourne</td>
+</tr>
+<tr>
+<td>Secteur « en retard » qui remonte</td>
+<td>Début de retournement, à confirmer par le cadran et les rangs</td>
+</tr>
+<tr>
+<td>Majorité des secteurs dans « en tête »</td>
+<td>Marché large et porteur</td>
+</tr>
+<tr>
+<td>Majorité dans « en retard »</td>
+<td>Marché sous pression généralisée</td>
+</tr>
+</tbody>
+</table>
+<p>Le RRG est <span class="text-keyword">en avance</span> sur le cadran : le momentum change avant la performance cumulée.</p>
+<h2 id="lecture-de-la-rotation-les-secteurs-qui-entrent-et-qui-sortent">Lecture de la rotation : les secteurs qui entrent et qui sortent<a class="headerlink" href="#lecture-de-la-rotation-les-secteurs-qui-entrent-et-qui-sortent" title="Permanent link">&para;</a></h2>
+<p>Ce bloc compare le classement des secteurs leur rang sur <span class="text-keyword">six mois</span> avec leur classement sur <span class="text-keyword">un mois</span>.</p>
+<p>Le rang <code>1</code> correspond au meilleur secteur en performance relative, un rang plus élevé correspond à une position moins favorable.</p>
+<p>À côté de chaque secteur, la valeur « +6.6 pts (1M) » est son écart de performance contre SPY sur 1 mois.</p>
+<p>Deux groupes sont affichés :</p>
+<h3 id="capitaux-qui-entrent">Capitaux qui entrent<a class="headerlink" href="#capitaux-qui-entrent" title="Permanent link">&para;</a></h3>
+<p>Cette colonne présente les secteurs qui ont gagné au moins deux places entre le classement à six mois et celui à un mois. Le rapport affiche au maximum les trois plus fortes progressions.</p>
+<p>Exemple de lecture :</p>
+<p><code>10e → 1e  ▲9</code></p>
+<p>Le secteur est passé de la dixième place à la première, soit un gain de neuf rangs.</p>
+<h3 id="capitaux-qui-sortent">Capitaux qui sortent<a class="headerlink" href="#capitaux-qui-sortent" title="Permanent link">&para;</a></h3>
+<p>Cette colonne présente les secteurs qui ont perdu au moins deux places entre les deux horizons. Le rapport affiche au maximum les trois reculs les plus importants.</p>
+<p>Exemple de lecture :</p>
+<p><code>4e → 10e  ▼6</code></p>
+<p>Le secteur est passé de la quatrième place à la dixième, soit une perte de six rangs.</p>
+<p>Le terme « capitaux qui entrent/sortent » doit être compris ici comme une <span class="text-keyword">lecture du déplacement du leadership relatif</span>. Il ne s’agit pas d’une mesure des souscriptions ou rachats de fonds.</p>
+<h3 id="la-phrase-de-synthese">La phrase de synthèse<a class="headerlink" href="#la-phrase-de-synthese" title="Permanent link">&para;</a></h3>
+<p>La phrase orange située en bas du bloc résume le déplacement entre les aiguilles 6 mois et 1 mois. Elle indique les secteurs associés aux deux directions, leurs phases et l’angle de rotation.</p>
+<p>Si le déplacement est inférieur au seuil de 15°, le texte signale qu’aucune rotation nette n’est détectée et que le leadership reste autour du secteur désigné par l’aiguille rapide.</p>
+<figure style="text-align: center;">
+  <a href="/images/market-dashboard/rotation-sectorielle-enpied.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Rotation sectorielle">
+    <img src="/images/market-dashboard/rotation-sectorielle-enpied.png"/>
+  </a>
+  <figcaption><em>TradingInPython - Tableau de bord des marchés - Rotation sectorielle</em></figcaption>
+</figure>
+
+<h2 id="le-tableau-sectoriel-detaille">Le tableau sectoriel détaillé<a class="headerlink" href="#le-tableau-sectoriel-detaille" title="Permanent link">&para;</a></h2>
+<p>Le tableau rassemble les informations nécessaires pour comparer les onze secteurs ligne par ligne. Le tableau est trié par performance relative sur 1 mois, du meilleur au moins bon.</p>
+<table>
+<thead>
+<tr>
+<th>Colonne</th>
+<th>Signification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="text-keyword">Secteur</span></td>
+<td>Nom du secteur représenté par son ETF SPDR.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Phase</span></td>
+<td>Phase de cycle attribuée au secteur.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">6 mois</span></td>
+<td>Performance relative du secteur par rapport au SPY sur 126 séances.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">3 mois</span></td>
+<td>Performance relative sur 63 séances.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">1 mois</span></td>
+<td>Performance relative sur 21 séances.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">1 semaine</span></td>
+<td>Performance relative sur 5 séances.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Rang 6M → 1M</span></td>
+<td>Classement du secteur à six mois, puis à un mois, avec le nombre de rangs gagnés ou perdus.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">RRG</span></td>
+<td>Quadrant dans lequel se trouve le secteur sur le graphique RRG.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Flux 1M</span>*</td>
+<td>Proxy de la pression acheteuse ou vendeuse calculé sur les 21 dernières séances.</td>
+</tr>
+</tbody>
+</table>
+<p>Le tableau est classé de la meilleure à la moins bonne performance relative sur un mois. La colonne <span class="text-keyword">1 mois</span> est mise en évidence pour faciliter le repérage du leadership à court terme.</p>
+<h3 id="lire-les-rangs">Lire les rangs<a class="headerlink" href="#lire-les-rangs" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>▲</code> : le secteur gagne des places dans le classement ;</li>
+<li><code>▼</code> : le secteur perd des places ;</li>
+<li><code>=</code> : son rang reste identique.</li>
+</ul>
+<p>Le rang est relatif aux autres secteurs disponibles : un secteur peut gagner des places même si sa performance absolue est négative, dès lors qu’il baisse moins que les autres.</p>
+<h3 id="lire-la-colonne-flux-proxy">Lire la colonne Flux (proxy)<a class="headerlink" href="#lire-la-colonne-flux-proxy" title="Permanent link">&para;</a></h3>
+<p>C'est la <strong>part nette du volume en dollars échangé les jours de hausse</strong> sur 21 séances : (volume en dollars des jours de hausse − volume des jours de baisse) ÷ volume total. La jauge est pleine à ±40 %.</p>
+<ul>
+<li>Positif : les échanges se concentrent sur les séances de hausse (accumulation).</li>
+<li>Négatif : les échanges se concentrent sur les séances de baisse (distribution).</li>
+</ul>
+<p>Le flux est représenté autour d’un axe central :</p>
+<ul>
+<li>barre vers la droite et valeur positive : davantage de volume en dollars a été associé aux séances de hausse,</li>
+<li>barre vers la gauche et valeur négative : davantage de volume en dollars a été associé aux séances de baisse,</li>
+<li>tiret : données de volume indisponibles.</li>
+</ul>
+<p><span class="text-keyword">Important : ce flux est un proxy, ce n'est pas la collecte nette des ETF, ce n'est pas un flux réel d’investissement.</span>, il n'est pas disponible dans les données gratuites. Le calcul multiplie le volume quotidien par le cours, puis affecte le signe de la variation de clôture de la séance. Il agrège ensuite ces montants sur 21 séances. Il ne connaît ni le sens des transactions individuelles, ni les créations/rachats de parts des ETF, ni les flux institutionnels.</p>
+<h2 id="les-ratios-risk-on-risk-off">Les ratios RISK-ON / RISK-OFF<a class="headerlink" href="#les-ratios-risk-on-risk-off" title="Permanent link">&para;</a></h2>
+<p>Les quatre cartes du bas examinent des rapports entre actifs ou paniers d’actifs. Elles complètent la lecture sectorielle en indiquant si le marché favorise plutôt les secteurs cycliques, les secteurs défensifs, la technologie ou les petites capitalisations.</p>
+<p>Chaque carte présente :</p>
+<ul>
+<li>la variation du ratio sur un mois ;</li>
+<li>un badge <span class="text-keyword">RISK-ON</span> ou <span class="text-keyword">RISK-OFF</span> ;</li>
+<li>une courbe d’évolution sur six mois ;</li>
+<li>une moyenne mobile à 50 séances, tracée en gris.</li>
+</ul>
+<p>Le ratio est considéré <span class="text-keyword">RISK-ON</span> lorsque sa valeur actuelle est supérieure ou égale à sa moyenne mobile à 50 séances. Dans le cas contraire, il est considéré <span class="text-keyword">RISK-OFF</span>.</p>
+<table>
+<thead>
+<tr>
+<th>Ratio</th>
+<th>Ce qu’il compare</th>
+<th>Lecture générale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="text-keyword">Cycliques / Défensifs (paniers)</span></td>
+<td>Panier équipondéré de secteurs cycliques divisé par un panier équipondéré de secteurs défensifs.</td>
+<td>Une hausse indique une préférence relative pour les secteurs cycliques ; une baisse indique une préférence relative pour les secteurs défensifs.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Conso. cyclique / Conso. de base</span></td>
+<td>ETF <code>XLY</code> divisé par <code>XLP</code>.</td>
+<td>Mesure la préférence relative entre consommation discrétionnaire et consommation de base.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Technologie / Services publics</span></td>
+<td>ETF <code>XLK</code> divisé par <code>XLU</code>.</td>
+<td>Compare un secteur généralement plus sensible à la croissance et aux valorisations avec un secteur plus défensif.</td>
+</tr>
+<tr>
+<td><span class="text-keyword">Petites / grandes cap. (IWM / SPY)</span></td>
+<td>ETF Russell 2000 <code>IWM</code> divisé par ETF S&amp;P 500 <code>SPY</code>.</td>
+<td>Une hausse indique une meilleure dynamique relative des petites capitalisations par rapport au S&amp;P 500.</td>
+</tr>
+</tbody>
+</table>
+<p>Les paniers cycliques et défensifs sont constitués à partir des secteurs définis dans le cadran. Chaque série sectorielle est d’abord ramenée à une base commune, puis les valeurs du panier sont moyennées.</p>
+<p>Les ratios sont rebasés à <span class="text-keyword">100</span> sur la fenêtre graphique de six mois. La courbe colorée montre le ratio ; la ligne grise représente sa moyenne mobile à 50 séances. Le pourcentage affiché en grand correspond à sa variation sur un mois, et non à sa valeur indicielle.</p>
+<p>Un ratio en RISK-ON ne signifie pas automatiquement que l’ensemble du marché est haussier. Il indique seulement que le rapport considéré se situe au-dessus de sa moyenne mobile à 50 séances.</p>
+<h2 id="methode-de-calcul-et-donnees-utilisees">Méthode de calcul et données utilisées<a class="headerlink" href="#methode-de-calcul-et-donnees-utilisees" title="Permanent link">&para;</a></h2>
+<h3 id="univers-suivi">Univers suivi<a class="headerlink" href="#univers-suivi" title="Permanent link">&para;</a></h3>
+<p>Le rapport utilise les onze ETF sectoriels SPDR suivants :</p>
+<table>
+<thead>
+<tr>
+<th>Secteur</th>
+<th>Symbole</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Technologie</td>
+<td><code>XLK</code></td>
+</tr>
+<tr>
+<td>Finance</td>
+<td><code>XLF</code></td>
+</tr>
+<tr>
+<td>Santé</td>
+<td><code>XLV</code></td>
+</tr>
+<tr>
+<td>Énergie</td>
+<td><code>XLE</code></td>
+</tr>
+<tr>
+<td>Consommation cyclique</td>
+<td><code>XLY</code></td>
+</tr>
+<tr>
+<td>Consommation de base</td>
+<td><code>XLP</code></td>
+</tr>
+<tr>
+<td>Industrie</td>
+<td><code>XLI</code></td>
+</tr>
+<tr>
+<td>Matériaux</td>
+<td><code>XLB</code></td>
+</tr>
+<tr>
+<td>Services publics</td>
+<td><code>XLU</code></td>
+</tr>
+<tr>
+<td>Immobilier</td>
+<td><code>XLRE</code></td>
+</tr>
+<tr>
+<td>Communication</td>
+<td><code>XLC</code></td>
+</tr>
+</tbody>
+</table>
+<p>Le S&amp;P 500 (<code>SPY</code>) sert de référence pour les performances relatives et le RRG. L’ETF <code>IWM</code> est également chargé pour le ratio petites/grandes capitalisations.</p>
+<h3 id="source-et-historique">Source et historique<a class="headerlink" href="#source-et-historique" title="Permanent link">&para;</a></h3>
+<p>Les cours et volumes sont récupérés avec <span class="text-keyword">Yahoo Finance via <code>yfinance</code></span>, sur une fenêtre d’environ un an. Les cours sont demandés avec <code>auto_adjust=True</code>.</p>
+<p>Le calcul du RRG et de sa traînée exige un historique minimal de <span class="text-keyword">141 séances</span>. Le rapport doit également disposer du <code>SPY</code> et d’au moins six ETF sectoriels ayant un historique suffisant. Si ces conditions ne sont pas réunies, la construction du rapport est interrompue avec un message d’historique insuffisant.</p>
+<p>La date affichée correspond à la dernière date de cotation exploitable dans les données reçues. Selon les instruments et la disponibilité de Yahoo Finance, les données peuvent être différées, incomplètes ou ne pas partager exactement le même calendrier de séances.</p>
+<h3 id="horizons-utilises">Horizons utilisés<a class="headerlink" href="#horizons-utilises" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Horizon</th>
+<th style="text-align: right;">Nombre de séances</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 semaine</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>1 mois</td>
+<td style="text-align: right;">21</td>
+</tr>
+<tr>
+<td>3 mois</td>
+<td style="text-align: right;">63</td>
+</tr>
+<tr>
+<td>6 mois</td>
+<td style="text-align: right;">126</td>
+</tr>
+</tbody>
+</table>
+<p>Ces fenêtres sont exprimées en séances de marché, et non en jours calendaires.</p>
+<h2 id="comment-lire-longlet-dans-la-pratique">Comment lire l’onglet dans la pratique ?<a class="headerlink" href="#comment-lire-longlet-dans-la-pratique" title="Permanent link">&para;</a></h2>
+<p>Pour obtenir une lecture cohérente, il est préférable de ne pas isoler un seul indicateur.</p>
+<ol>
+<li><span class="text-keyword">Commencer par l’en-tête</span> : repérer le déplacement entre six mois et un mois, la phase actuelle et les secteurs qui dominent ou décrochent.</li>
+<li><span class="text-keyword">Observer le cadran</span> : vérifier si le changement de direction des aiguilles est net et si leur cohérence est élevée ou faible.</li>
+<li><span class="text-keyword">Vérifier le RRG</span> : regarder si les secteurs gagnants sont en tête ou en reprise, et si les secteurs historiquement forts commencent à s’affaiblir.</li>
+<li><span class="text-keyword">Confirmer avec les rangs</span> : identifier les secteurs qui gagnent réellement des places entre les horizons de six mois et d’un mois.</li>
+<li><span class="text-keyword">Comparer avec les ratios</span> : déterminer si la dynamique favorise les cycliques, les défensifs, la technologie ou les petites capitalisations.</li>
+<li><span class="text-keyword">Utiliser le flux comme information complémentaire</span> : il peut renforcer ou nuancer une lecture, mais ne doit pas être interprété comme une donnée officielle de collecte des ETF.</li>
+</ol>
+<p>Une convergence entre plusieurs lectures renforce l’intérêt du signal. À l’inverse, des informations contradictoires peuvent traduire une phase de transition, un leadership étroit ou une rotation encore peu établie.</p>
+<h2 id="exemple-de-lecture-seance-du-30-novembre-2026">Exemple de lecture - séance du 30 novembre 2026<a class="headerlink" href="#exemple-de-lecture-seance-du-30-novembre-2026" title="Permanent link">&para;</a></h2>
+<p>Sur la capture fournie, le cadran indique un déplacement du leadership de <span class="text-keyword">Santé</span> sur six mois vers <span class="text-keyword">Finance</span> sur un mois, avec une rotation d’environ <span class="text-keyword">47° dans le sens horaire</span>. La lecture proposée est donc un déplacement depuis une phase défensive vers le début du cycle.</p>
+<p>Le classement relatif sur un mois fait ressortir notamment :</p>
+<ul>
+<li><span class="text-keyword">Communication</span> en tête avec <code>+12,7</code> points relatifs ;</li>
+<li><span class="text-keyword">Consommation cyclique</span> avec <code>+8,3</code> ;</li>
+<li><span class="text-keyword">Consommation de base</span> avec <code>+8,2</code> ;</li>
+<li><span class="text-keyword">Technologie</span> en dernière position avec <code>-9,5</code> ;</li>
+<li><span class="text-keyword">Énergie</span> avec <code>-4,7</code>.</li>
+</ul>
+<p>La lecture des rangs montre des progressions marquées pour Communication (<code>10e → 1e</code>) et Consommation cyclique (<code>8e → 2e</code>), tandis qu’Énergie (<code>4e → 10e</code>) et Santé (<code>1e → 7e</code>) reculent dans le classement.</p>
+<p>Le RRG affiche alors sept secteurs <span class="text-keyword">En tête</span>, un <span class="text-keyword">Affaibli</span>, un <span class="text-keyword">En retard</span> et deux <span class="text-keyword">En reprise</span>. Les ratios sont plus nuancés : le rapport Technologie / Services publics est en RISK-OFF, tandis que Consommation cyclique / Consommation de base et Petites / grandes capitalisations sont en RISK-ON.</p>
+<p>Cet exemple montre pourquoi il est utile de croiser les panneaux : la rotation générale semble avancer vers une phase plus cyclique, mais tous les indicateurs ne confirment pas le même scénario avec la même intensité.</p>
+<h2 id="limites-et-precautions-dinterpretation">Limites et précautions d’interprétation<a class="headerlink" href="#limites-et-precautions-dinterpretation" title="Permanent link">&para;</a></h2>
+<ul>
+<li>La roue du cycle économique est un <span class="text-keyword">modèle simplifié</span> destiné à faciliter la lecture, pas une loi économique.</li>
+<li>Les performances sont relatives au <code>SPY</code> : elles ne décrivent pas à elles seules la performance absolue d’un secteur.</li>
+<li>Les aiguilles résument la distribution des performances relatives ; elles ne représentent pas des flux de capitaux mesurés.</li>
+<li>Le RRG est une approximation calculée à partir des cours disponibles dans le dashboard.</li>
+<li>Les entrées et sorties sont détectées à partir des changements de rang, pas à partir des flux de souscriptions ou de rachats.</li>
+<li>La colonne Flux est une approximation fondée sur le volume en dollars et le signe de la variation quotidienne de clôture.</li>
+<li>Les ratios risk-on/risk-off comparent des instruments précis et leur moyenne mobile ; ils ne constituent pas un verdict global sur le marché.</li>
+<li>Les résultats dépendent de la qualité, de la fréquence et de la disponibilité des données Yahoo Finance.</li>
+</ul>
+<p><span class="text-keyword">Aucun indicateur de cet onglet ne constitue une recommandation d’investissement.</span> Il s’agit d’outils d’observation et d’aide à l’analyse, à confronter au contexte macroéconomique, aux tendances de marché et à sa propre méthode de gestion du risque.</p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Dernière mise à jour">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="1 décembre 2026 11:36:58 UTC"><span class="timeago" datetime="2026-12-01T11:36:58+00:00" locale="fr"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="1 décembre 2026 11:36:58 UTC">2026-12-01</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Retour en haut de la page
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 <a href="https://www.trading-et-data-analyses.com">Trading et Data Analyses</a> –  <a href="/mentions-legales/">Mentions légales</a>
+
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/SoDevLog/PyTrading" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.linkedin.com/in/bruno-raby" target="_blank" rel="noopener" title="www.linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.trading-et-data-analyses.com" target="_blank" rel="noopener" title="www.trading-et-data-analyses.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M640 64 435.8 463.2H244l85.5-165.5h-3.8C255.1 389.3 149.9 449.5 0 463.2V300.1s95.9-5.7 152.3-64.9H0V64h171.1v140.8h3.8l70-140.8h129.4v139.9h3.8L450.7 64z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="mailto:plateforme@sodevlog.com" target="_blank" rel="noopener" title="" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4l208 156a48 48 0 0 0 57.6 0l208-156c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48zM0 196v188c0 35.3 28.7 64 64 64h384c35.3 0 64-28.7 64-64V196L313.6 344.8c-34.1 25.6-81.1 25.6-115.2 0z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="/mentions-legales/" target="_blank" rel="noopener" title="" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M64 0C28.7 0 0 28.7 0 64v384c0 35.3 28.7 64 64 64h256c35.3 0 64-28.7 64-64V170.5c0-17-6.7-33.3-18.7-45.3L258.7 18.7C246.7 6.7 230.5 0 213.5 0zm261.5 176H232c-13.3 0-24-10.7-24-24V58.5z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["content.icon", "navigation.instant", "navigation.top", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Copi\u00e9 dans le presse-papier", "clipboard.copy": "Copier dans le presse-papier", "search.result.more.one": "1 de plus sur cette page", "search.result.more.other": "# de plus sur cette page", "search.result.none": "Aucun document trouv\u00e9", "search.result.one": "1 document trouv\u00e9", "search.result.other": "# documents trouv\u00e9s", "search.result.placeholder": "Taper pour d\u00e9marrer la recherche", "search.result.term.missing": "Non trouv\u00e9", "select.version": "S\u00e9lectionner la version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.f55a23d4.min.js"></script>
+      
+        <script src="../../js/timeago.min.js"></script>
+      
+        <script src="../../js/timeago_mkdocs_material.js"></script>
+      
+        <script src="../../js/glightbox.min.js"></script>
+      
+        <script src="../../js/glightbox-init.js"></script>
+      
+        <script src="../../js/clarity.js"></script>
+      
+        <script src="../../js/github-release.js"></script>
+      
+    
+  </body>
+</html>

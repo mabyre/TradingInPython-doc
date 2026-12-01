@@ -72,11 +72,13 @@ Obsolète !!!
 
 ## RegEx
 
-Remplacer ```**Mon texte**``` par ```\{\{"Mon texte"|keyword}}``` :
+Remplacer ```**Mon texte**``` par ```{\{"Mon texte"|keyword}}``` :
 
 ```
 \*\*(.+?)\*\*
 ```
+
+supprimer le  '\'
 
 ```
 {\{"$1"|keyword}}
