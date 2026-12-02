@@ -3318,14 +3318,78 @@
 <p>Une prime négative signifie que la volatilité implicite est inférieure à la volatilité réalisée.</p>
 <p>Dans la logique du programme, cela signifie que le marché peut sous-évaluer le risque par rapport aux mouvements effectivement constatés.</p>
 <h3 id="le-credit-hyg-ief">Le crédit : HYG / IEF<a class="headerlink" href="#le-credit-hyg-ief" title="Permanent link">&para;</a></h3>
-<p>Un autre signal important provient du marché obligataire.</p>
-<p>Le ratio HYG / IEF compare :</p>
+<p>Pour observer le comportement des investisseurs face au risque de crédit on regarde le marché obligataire, le ratio <span class="text-keyword">HYG / IEF</span> compare deux catégories d'obligations américaines :</p>
 <ul>
-<li>HYG : les obligations d'entreprises à haut rendement.</li>
-<li>IEF : les obligations du Trésor américain à échéance intermédiaire, de 7 à 10 ans.</li>
+<li><span class="text-keyword">HYG (High Yield Corporate Bonds)</span> : ETF composé d'obligations d'entreprises à haut rendement, mais présentant un risque de crédit plus élevé. Ces obligations sont souvent appelées <em>High Yield</em> ou <em>Junk Bonds</em>.</li>
+<li><span class="text-keyword">IEF (7-10 Year Treasury Bonds)</span> : ETF composé d'obligations du Trésor américain dont les échéances se situent entre 7 et 10 ans. Elles constituent une référence pour les placements obligataires considérés comme moins risqués.</li>
 </ul>
-<p>Lorsque ce ratio se détériore, les obligations d'entreprises risquées sous-performent les obligations d'État.</p>
+<p>Lorsque les investisseurs sont confiants dans la situation économique, ils acceptent généralement plus facilement de détenir des obligations d'entreprises présentant un risque de défaut plus élevé, en contrepartie d'un rendement supérieur.</p>
+<p>À l'inverse, lorsque les inquiétudes augmentent, ils peuvent réduire leur exposition aux obligations High Yield et privilégier les obligations souveraines américaines.</p>
+<p>Le ratio permet ainsi d'observer indirectement l'évolution de l'appétit pour le risque sur le marché obligataire.</p>
+<table>
+<thead>
+<tr>
+<th>Évolution du ratio</th>
+<th>Interprétation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ratio en hausse</td>
+<td>HYG surperforme IEF. L'appétit pour le risque s'améliore.</td>
+</tr>
+<tr>
+<td>Ratio stable</td>
+<td>Pas de changement significatif dans la préférence des investisseurs.</td>
+</tr>
+<tr>
+<td>Ratio en baisse</td>
+<td>HYG sous-performe IEF. Les investisseurs deviennent plus prudents.</td>
+</tr>
+</tbody>
+</table>
+<p>Lorsque ce ratio se détériore, les obligations d'entreprises risquées perdent relativement de la valeur par rapport aux obligations souveraines.</p>
 <p>Cela peut traduire une augmentation de l'<span class="text-keyword">aversion au risque</span> et une <span class="text-keyword">dégradation des conditions de crédit</span>.</p>
+<p>Dans <span class="text-keyword">TradingInPython</span>, la carte affiche la variation du ratio sur environ un mois (1 m).</p>
+<table>
+<thead>
+<tr>
+<th>Variation mensuelle</th>
+<th>Interprétation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+2,0 %</td>
+<td>Amélioration sensible de l'appétit pour le risque.</td>
+</tr>
+<tr>
+<td>+0,5 %</td>
+<td>Amélioration modérée.</td>
+</tr>
+<tr>
+<td>0,0 %</td>
+<td>Stabilité relative du marché du crédit.</td>
+</tr>
+<tr>
+<td>-0,5 %</td>
+<td>Premiers signes de détérioration.</td>
+</tr>
+<tr>
+<td>-1,0 %</td>
+<td>Sous-performance plus marquée des obligations High Yield.</td>
+</tr>
+<tr>
+<td>-2,0 %</td>
+<td>Détérioration importante, nécessitant une attention particulière.</td>
+</tr>
+</tbody>
+</table>
+<p>L'importance du mouvement doit également être appréciée par rapport à la volatilité historique du ratio.</p>
+<div class="admonition note">
+<p class="admonition-title">Attention</p>
+<p>Le ratio HYG / IEF ne mesure pas directement les spreads de crédit. Il s'agit d'un indicateur de performance relative entre deux ETF obligataires. Les variations des taux d'intérêt et les différences de sensibilité aux taux des deux fonds peuvent également influencer son évolution.</p>
+</div>
 <h3 id="fear-greed-et-putcall">Fear &amp; Greed et Put/Call<a class="headerlink" href="#fear-greed-et-putcall" title="Permanent link">&para;</a></h3>
 <p>Deux indicateurs complètent cette lecture :</p>
 <p><span class="text-keyword">CNN Fear &amp; Greed</span></p>
@@ -3357,7 +3421,7 @@
 <p>Le pilier Leadership s'intéresse aux rotations sectorielles.</p>
 <p>Il ne suffit pas de savoir si le marché progresse ou recule. Il est également important d'identifier les secteurs qui surperforment.</p>
 <p>En Bourse, les rotations sectorielles peuvent révéler un changement de comportement des investisseurs avant même qu'une tendance générale des indices soit clairement établie.</p>
-<p>TradingInPython répartit les secteurs américains en deux grandes catégories.</p>
+<p><span class="text-keyword">TradingInPython</span> répartit les secteurs américains en deux grandes catégories.</p>
 <h3 id="les-secteurs-cycliques">Les secteurs cycliques<a class="headerlink" href="#les-secteurs-cycliques" title="Permanent link">&para;</a></h3>
 <p>Ils sont généralement plus sensibles à la croissance économique et à l'évolution de la demande :</p>
 <ul>
@@ -3424,9 +3488,9 @@
 <h3 id="les-horaires-des-marches">Les horaires des marchés<a class="headerlink" href="#les-horaires-des-marches" title="Permanent link">&para;</a></h3>
 <p>TradingInPython affiche les informations de quatre grandes places :</p>
 <ul>
-<li>Tokyo ;</li>
-<li>Paris ;</li>
-<li>Londres ;</li>
+<li>Tokyo,</li>
+<li>Paris,</li>
+<li>Londres,</li>
 <li>New York.</li>
 </ul>
 <p>Chaque marché est accompagné de son état : ouvert, en pause ou fermé, ainsi que du temps restant avant son ouverture ou sa fermeture.</p>
@@ -3782,7 +3846,7 @@ est mixte (D = 0), le régime final est automatiquement <span class="text-keywor
 <p>Le Briefing a été conçu pour éviter une erreur fréquente en trading : prendre une décision à partir d'un seul graphique ou d'un seul indicateur.</p>
 <p>Le prix est important, mais il ne raconte pas toute l'histoire.</p>
 <p>La largeur du marché révèle si le mouvement est partagé. La volatilité et le crédit permettent d'évaluer les tensions. Les rotations sectorielles montrent les préférences des investisseurs. Le calendrier permet d'anticiper les moments où le marché risque de devenir plus instable.</p>
-<p>En combinant ces informations, TradingInPython propose une lecture structurée de l'environnement boursier.</p>
+<p>En combinant ces informations, <span class="text-keyword">TradingInPython</span> propose une lecture structurée de l'environnement boursier.</p>
 <p>Il ne remplace ni l'analyse technique d'un titre, ni une stratégie de trading, ni la gestion du risque individuelle.</p>
 <p>Il répond à une question préalable :</p>
 <p><span class="text-keyword">Est-ce que les conditions générales du marché sont suffisamment favorables pour prendre des risques, ou faut-il au contraire ralentir et attendre de meilleures configurations ?</span></p>
