@@ -62,18 +62,18 @@ La première carte mesure la direction générale des marchés actions.
 
 TradingInPython observe huit grands indices internationaux :
 
-- S&P 500 ;
-- Nasdaq ;
-- Dow Jones ;
-- CAC 40 ;
-- DAX ;
-- FTSE 100 ;
-- Nikkei 225 ;
-- Hang Seng.
+- S&P 500
+- Nasdaq
+- Dow Jones
+- CAC 40
+- DAX
+- FTSE 100
+- Nikkei 225
+- Hang Seng
 
 Pour chaque indice, le programme compare le dernier cours de clôture à deux moyennes mobiles :
 
-- MM50 : moyenne mobile des 50 dernières séances ;
+- MM50 : moyenne mobile des 50 dernières séances
 - MM200 : moyenne mobile des 200 dernières séances.
 
 La classification est la suivante :
@@ -102,8 +102,8 @@ La courbe rouge ou verte représente l'évolution du S&P 500 sur environ six moi
 
 Sous cette courbe, chaque indice dispose de deux performances :
 
-- {{"1 jour"|keyword}} : évolution de la dernière séance ;
-- {{"1 mois"|keyword}} : évolution sur environ 21 séances de Bourse.
+- {{"1 jour"|keyword}} : évolution de la dernière séance
+- {{"1 mois"|keyword}} : évolution sur environ 21 séances de Bourse
 
 De plus, les pastilles colorées indiquent la classification par rapport aux moyennes mobiles.
 
@@ -149,9 +149,9 @@ La MM200 donne une vision plus long terme de la structure du marché.
 
 TradingInPython utilise les repères suivants :
 
-- 55 % ou davantage : participation longue favorable ;
-- entre 45 et 55 % : situation intermédiaire ;
-- 45 % ou moins : participation longue faible.
+- 55 % ou davantage : participation longue favorable
+- entre 45 et 55 % : situation intermédiaire
+- 45 % ou moins : participation longue faible
 
 Une faiblesse simultanée des pourcentages au-dessus des MM50 et MM200 révèle un marché dont la structure interne est fragile.
 
@@ -161,7 +161,7 @@ Cet indicateur compare le nombre de titres inscrivant un nouveau plus-haut à ce
 
 La différence est particulièrement intéressante :
 
-- davantage de nouveaux plus-hauts : amélioration de la largeur du marché ;
+- davantage de nouveaux plus-hauts : amélioration de la largeur du marché
 - davantage de nouveaux plus-bas : détérioration de la structure interne.
 
 Le tableau affiche le solde entre ces deux populations.
@@ -209,9 +209,9 @@ Chaque composante reçoit une note de -1, 0 ou +1.
 
 La somme permet d'obtenir le verdict :
 
-- {{"LARGE"|keyword}} : total d'au moins +2 ;
-- {{"ÉTROITE"|keyword}} : total inférieur ou égal à -2 ;
-- {{"MITIGÉE"|keyword}} : résultat intermédiaire.
+- {{"LARGE"|keyword}} : total d'au moins +2
+- {{"ÉTROITE"|keyword}} : total inférieur ou égal à -2
+- {{"MITIGÉE"|keyword}} : résultat intermédiaire
 
 Il faut disposer d'au moins deux composantes exploitables pour calculer le score.
 
@@ -270,9 +270,9 @@ Une hausse importante du VVIX peut signaler une nervosité accrue sur le marché
 
 Les repères utilisés sont :
 
-- moins de 85 : situation relativement calme ;
-- de 85 à moins de 110 : vigilance ;
-- 110 ou davantage : stress élevé.
+- moins de 85 : situation relativement calme
+- de 85 à moins de 110 : vigilance
+- 110 ou davantage : stress élevé
 
 ### Prime de variance
 
@@ -381,21 +381,21 @@ En Bourse, les rotations sectorielles peuvent révéler un changement de comport
 
 Ils sont généralement plus sensibles à la croissance économique et à l'évolution de la demande :
 
-- Technologie ;
-- Consommation cyclique ;
-- Industrie ;
-- Finance ;
-- Matériaux ;
-- Communication.
+- Technologie
+- Consommation cyclique
+- Industrie
+- Finance
+- Matériaux
+- Communication
 
 ### Les secteurs défensifs
 
 Ils sont traditionnellement considérés comme plus résistants aux ralentissements économiques :
 
-- Consommation de base ;
-- Santé ;
-- Services publics ;
-- Immobilier.
+- Consommation de base
+- Santé
+- Services publics
+- Immobilier
 
 Le programme calcule la performance moyenne de chaque groupe sur environ un mois.
 
@@ -419,9 +419,9 @@ Les barres permettent de visualiser immédiatement les écarts de performance.
 
 La partie droite présente :
 
-- la performance moyenne des secteurs cycliques ;
-- la performance moyenne des secteurs défensifs ;
-- l'écart entre les deux groupes.
+- la performance moyenne des secteurs cycliques
+- la performance moyenne des secteurs défensifs
+- l'écart entre les deux groupes
 
 Elle affiche également les variations quotidiennes du pétrole, de l'or et de l'argent.
 
@@ -459,9 +459,9 @@ Le calendrier présente les événements économiques et certaines échéances d
 
 Il peut notamment intégrer :
 
-- les annonces macroéconomiques ;
-- les événements de politique monétaire ;
-- les échéances liées aux marchés d'options ;
+- les annonces macroéconomiques
+- les événements de politique monétaire
+- les échéances liées aux marchés d'options
 - certaines échéances particulières comme les expirations simultanées de contrats.
 
 Les événements importants sont mis en évidence.
@@ -579,10 +579,10 @@ Une tendance baissière ne suffit pas pour parler de capitulation. Il faut égal
 
 Le stress extrême peut être détecté à partir de plusieurs éléments :
 
-- VIX supérieur ou égal à 30 ;
-- ratio VIX / VIX 3 mois supérieur ou égal à 1,05 ;
-- CNN Fear & Greed inférieur à 25 ;
-- Put/Call total Cboe supérieur ou égal à 1,20.
+- VIX supérieur ou égal à 30
+- ratio VIX / VIX 3 mois supérieur ou égal à 1,05
+- CNN Fear & Greed inférieur à 25
+- Put/Call total Cboe supérieur ou égal à 1,20
 
 Si le risque est tendu sans réunir les conditions de capitulation, le régime devient RISK-OFF.
 
@@ -701,9 +701,9 @@ Ces valeurs traduisent une structure interne encore fragile.
 
 Certains éléments sont néanmoins plus encourageants :
 
-- 214 actions en hausse contre 107 en baisse sur la séance ;
-- progression de la largeur de marché de 9 points sur cinq séances ;
-- avantage de 6,1 points pour l'équipondéré par rapport au pondéré ;
+- 214 actions en hausse contre 107 en baisse sur la séance
+- progression de la largeur de marché de 9 points sur cinq séances
+- avantage de 6,1 points pour l'équipondéré par rapport au pondéré
 - avantage de 3 points pour les petites capitalisations par rapport aux grandes.
 
 Il existe donc une amélioration récente de la participation, mais elle n'est pas encore suffisante pour considérer le marché comme largement haussier.
@@ -716,12 +716,12 @@ Sa baisse de 11,9 % sur cinq séances constitue un élément positif : la volati
 
 Mais d'autres informations imposent de rester prudent :
 
-- VIX / VIX 3 mois : 0,98 ;
-- VVIX : 108 ;
-- prime de variance : -8,5 points ;
-- performance mensuelle relative du crédit HYG / IEF : -1,5 % ;
-- CNN Fear & Greed : 25 ;
-- Put/Call Cboe : 0,83.
+- VIX / VIX 3 mois : 0,98
+- VVIX : 108
+- prime de variance : -8,5 points
+- performance mensuelle relative du crédit HYG / IEF : -1,5 %
+- CNN Fear & Greed : 25
+- Put/Call Cboe : 0,83
 
 Le verdict global reste VIGILANCE.
 
