@@ -1300,6 +1300,30 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Vos Positions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positions-ouvertes-et-rompu" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positions ouvertes et rompu
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reglement-dun-rompu" class="md-nav__link">
+    <span class="md-ellipsis">
+      Réglement d'un rompu
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1315,6 +1339,15 @@
   <a href="#rapport-statistiques" class="md-nav__link">
     <span class="md-ellipsis">
       Rapport statistiques
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#portefeuille-virtuel" class="md-nav__link">
+    <span class="md-ellipsis">
+      Portefeuille virtuel
     </span>
   </a>
   
@@ -2177,6 +2210,30 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Vos Positions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positions-ouvertes-et-rompu" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positions ouvertes et rompu
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reglement-dun-rompu" class="md-nav__link">
+    <span class="md-ellipsis">
+      Réglement d'un rompu
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -2192,6 +2249,15 @@
   <a href="#rapport-statistiques" class="md-nav__link">
     <span class="md-ellipsis">
       Rapport statistiques
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#portefeuille-virtuel" class="md-nav__link">
+    <span class="md-ellipsis">
+      Portefeuille virtuel
     </span>
   </a>
   
@@ -2321,7 +2387,31 @@
 </figure>
 
 <p>Cliquez sur la case à cocher <span class="text-keyword">"Position Ouvertes"</span> pour ne plus voir que les positions en cours.</p>
-<p>Lors de vore routine, vous pouvez par exemple rendre compte de la progression de votre Portefeuille et de vos différentes positions.</p>
+<p>Lors de votre routine, vous pouvez par exemple rendre compte de la progression de votre Portefeuille et de vos différentes positions.</p>
+<h3 id="positions-ouvertes-et-rompu">Positions ouvertes et rompu<a class="headerlink" href="#positions-ouvertes-et-rompu" title="Permanent link">&para;</a></h3>
+<p>Versions &gt; v2.3.0</p>
+<p>Un rompu, c'est la fraction d'action qui ne forme pas un titre entier lors d'une opération comme l'attribution gratuite : avec 1 action et une parité de 1 pour 10, cela vous donne droit à 0,1 action, que le courtier ne peut pas vous livrer et vous régler en espèces.</p>
+<p>Des rompus peuvent donc apparaitre lors d'un <a href="/glossaire/#split">Split</a>, lorsqu'il vous est attribué une fraction d'action.</p>
+<p>Le Portefeuille vous indique les dates et les splits pour les actions que vous détenez.</p>
+<p>Il se peut donc que l'onglet des position ouvertes vous affiche des fractions d'action dans le cas où vous n'avez pas encore résolu les rompus.</p>
+<figure style="text-align: center;">
+    <a href="/images/portfolio/rompus.png" class="glightbox" data-gallery="galerie" title="Portefeuille - Positions ouvertes - Rompu">
+        <img src="/images/portfolio/rompus.png" alt="Positions"/>
+    </a>
+    <figcaption><em>Portefeuille - Positions ouvertes - Rompu</em></figcaption>
+</figure>
+
+<p>Votre broker peut donc soit vous donner des actions soit vous les régler en espèces.</p>
+<h3 id="reglement-dun-rompu">Réglement d'un rompu<a class="headerlink" href="#reglement-dun-rompu" title="Permanent link">&para;</a></h3>
+<p>Si vous ne souhaitez plus voir ces fractions d'actions dans vos positions ouvertes, vous résolvez le rompu en <span class="text-keyword">ajoutant une Transaction de vente</span> à la date approximative du Split et à la valeur que devra verser votre broker :</p>
+<figure style="text-align: center;">
+    <a href="/images/portfolio/rompu-reglement.png" class="glightbox" data-gallery="galerie" title="Portefeuille - Positions ouvertes - Rompu réglement">
+        <img src="/images/portfolio/rompu-reglement.png" alt="Positions"/>
+    </a>
+    <figcaption><em>Portefeuille - Positions ouvertes - Rompu réglement</em></figcaption>
+</figure>
+
+<p>Ainsi vos performances seront plus justes.</p>
 <h2 id="vos-performances-de-trader">Vos Performances de trader<a class="headerlink" href="#vos-performances-de-trader" title="Permanent link">&para;</a></h2>
 <p>Pour les versions &gt; v1.8.5 : le graphe des performances de votre portefeuille.</p>
 <p>Vous pouvez suivre, jour après jour les performances de votre portefeuille en fonction de vos transactions, d'achat et de vente.</p>
@@ -2350,6 +2440,16 @@
     <figcaption><em>Portefeuille - Onglet Rapport</em></figcaption>
 </figure>
 
+<h2 id="portefeuille-virtuel">Portefeuille virtuel<a class="headerlink" href="#portefeuille-virtuel" title="Permanent link">&para;</a></h2>
+<p>Le Gestionnaire de portefeuilles n'est pas lié à un courtier : il se construit uniquement à partir des transactions que vous saisissez.</p>
+<p>Vous pouvez donc l'utiliser en mode "papier" pour enregistrer des achats et des ventes fictifs, avec la date, le prix et, si vous voulez un résultat réaliste, les frais que votre courtier aurait prélevés.</p>
+<p>L'application <span class="text-keyword">calcule comme pour un compte réel vos positions</span>, votre P&amp;L Réalisé et latent et la courbe de performance.</p>
+<p>C'est un bon moyen de <span class="text-keyword">"tester une stratégie"</span> ou de vous entraîner <span class="text-keyword">sans risquer d'argent</span>.</p>
+<p>Gardez simplement en tête que les prix saisis sont ceux que vous choisissez : un portefeuille virtuel ne tient pas compte du glissement (<a href="/glossaire/#slipage">Slipage</a>) de prix ni de la liquidité réelle, et ses résultats seront souvent plus flatteurs que ceux d'un compte réel.</p>
+<div class="admonition note">
+<p class="admonition-title">Conseil pour créer votre portefeuille virtuel</p>
+<p>L'application permet de choisir ou de créer plusieurs fichiers de transactions, créez un fichier séparé pour vore portefeuille virtuel, afin de <strong>ne surtout pas mélanger les deux</strong>.</p>
+</div>
 <h2 id="open-software">Open Software<a class="headerlink" href="#open-software" title="Permanent link">&para;</a></h2>
 <p>Vous avez besoin d'ouvrir le capot de la machine pour comprendre exactement comment ça fonctionne, retrouvez le code Python du Gestionnaire de Portefeuille dans le GitHub de la solution <a href="https://www.trading-et-data-analyses.com/p/plateforme-de-trading-technique.html" target="_blank">TradingInPython</a> :</p>
 <ul>
