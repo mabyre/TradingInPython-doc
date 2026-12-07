@@ -26,26 +26,27 @@ Fonctionne :
 - <a href="https://squidfunk.github.io/mkdocs-material/reference/admonitions/#supported-types" target="_blank">mkdocs-material/reference/admonitions/#supported-types</a>
 
 !!! note
-
     Ceci est une note qui n'est pas rétractable
 
 ```
 !!! note
 ```
 
-??? note
+!!! note "Note avec un titre"
+    Ceci est une note qui n'est pas rétractable
 
+```
+!!! note "Note avec un titre"
+```
+
+??? note
     Ceci est une note rétractable
 
-
 ```
 ??? note
 ```
 
-
-
 ???+ warning
-
     Ceci est une note rétractable
 
 ```
@@ -53,7 +54,6 @@ Fonctionne :
 ```
 
 !!! danger "ATTENTION DANGER"
-
     Là il faut faire très attention
 
 ```

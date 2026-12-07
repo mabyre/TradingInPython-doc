@@ -36,6 +36,13 @@ Deux autres dimensions viennent compléter l'analyse :
 
 Une distinction importante : le leadership et les catalyseurs ne modifient pas directement le régime calculé. Ils permettent plutôt d'affiner l'interprétation et d'adapter le plan de jeu.
 
+<figure style="text-align: center;">
+  <a href="/images/market-dashboard/briefing-synthese.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Briefing la synthèse">
+    <img src="/images/market-dashboard/briefing-synthese.png"/>
+  </a>
+  <figcaption><em>TradingInPython - Tableau de bord des marchés - Briefing la synthèse</em></figcaption>
+</figure>
+
 ### Les sept régimes possibles
 
 TradingInPython identifie sept configurations :
@@ -86,6 +93,13 @@ La classification est la suivante :
 
 Le grand indicateur numérique indique combien d'indices sont actuellement en tendance haussière.
 
+<figure style="text-align: center;">
+  <a href="/images/market-dashboard/direction.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Direction">
+    <img src="/images/market-dashboard/direction.png"/>
+  </a>
+  <figcaption><em>TradingInPython - Tableau de bord des marchés - Direction</em></figcaption>
+</figure>
+
 ### Pourquoi le seuil de 70 % est-il important ?
 
 Pour que le programme considère que le marché est globalement haussier ou baissier il faut qu'au moins 70 % des indices suivis présentent le même régime.
@@ -124,6 +138,13 @@ Dans ce cas, l'indice donne une impression de solidité qui ne correspond pas n�
 La Participation répond à la question :
 
 {{"La hausse est-elle réellement partagée par les actions qui composent notre univers de suivi ?"|keyword}}
+
+<figure style="text-align: center;">
+  <a href="/images/market-dashboard/participation.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Participation">
+    <img src="/images/market-dashboard/participation.png"/>
+  </a>
+  <figcaption><em>TradingInPython - Tableau de bord des marchés - Participation</em></figcaption>
+</figure>
 
 ### Le pourcentage de titres au-dessus de la MM50
 
@@ -224,6 +245,13 @@ Les hausses/baisses quotidiennes, la progression de la largeur sur cinq séances
 Un marché peut être hésitant sans être dangereux. À l'inverse, un marché qui semble relativement stable peut présenter des signes de tension dans les instruments de couverture ou sur le marché obligataire.
 
 Le pilier Risque cherche à identifier ces changements.
+
+<figure style="text-align: center;">
+  <a href="/images/market-dashboard/risque.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Risque">
+    <img src="/images/market-dashboard/risque.png"/>
+  </a>
+  <figcaption><em>TradingInPython - Tableau de bord des marchés - Risque</em></figcaption>
+</figure>
 
 ### Le VIX : le thermomètre de la volatilité
 
@@ -377,6 +405,13 @@ En Bourse, les rotations sectorielles peuvent révéler un changement de comport
 
 {{"TradingInPython"|keyword}} répartit les secteurs américains en deux grandes catégories.
 
+<figure style="text-align: center;">
+  <a href="/images/market-dashboard/leadership.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Leadership">
+    <img src="/images/market-dashboard/leadership.png"/>
+  </a>
+  <figcaption><em>TradingInPython - Tableau de bord des marchés - Leadership</em></figcaption>
+</figure>
+
 ### Les secteurs cycliques
 
 Ils sont généralement plus sensibles à la croissance économique et à l'évolution de la demande :
@@ -438,6 +473,13 @@ Elle répond à deux questions :
 - Quelles places boursières sont actuellement ouvertes ?
 - Quels événements importants sont susceptibles d'intervenir dans les prochains jours ?
 
+<figure style="text-align: center;">
+  <a href="/images/market-dashboard/catalyseur.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Catalyseur">
+    <img src="/images/market-dashboard/catalyseur.png"/>
+  </a>
+  <figcaption><em>TradingInPython - Tableau de bord des marchés - Catalyseur</em></figcaption>
+</figure>
+
 ### Les horaires des marchés
 
 TradingInPython affiche les informations de quatre grandes places :
@@ -480,6 +522,15 @@ Une annonce de banque centrale peut provoquer une forte réaction, mais elle peu
 
 {{"Lecture de trader :"|keyword}} je ne prends jamais une position importante sans regarder ce qui figure au calendrier. Une configuration technique intéressante juste avant une annonce majeure peut présenter un rapport risque/rendement très différent de celui observé en séance normale.
 
+!!! warning "Les évenements du Calendrier"
+    Pour remplir le calendrier c'est une procédure spéciale, vous devez **exécuter le script** :
+
+    - https://github.com/SoDevLog/PyTrading/blob/main/TradingInPython/_internal/market_calendar/macro_calendar.py
+
+    Pour ce faire utiliser le Script runner :
+    
+    - [Script runner](../script-interpreter/interface.md)
+
 ## Divergences et points d'attention : les signaux à ne pas ignorer
 
 C'est la dernière partie du Briefing, et probablement l'une des plus intéressantes pour un trader expérimenté.
@@ -503,6 +554,13 @@ Le programme recherche automatiquement plusieurs situations :
 - Une situation de peur extrême sur le Fear & Greed.
 
 Tous ces éléments ne signalent pas nécessairement un retournement immédiat. Ils constituent des alertes qui méritent une investigation supplémentaire.
+
+<figure style="text-align: center;">
+  <a href="/images/market-dashboard/divergence.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Divergence">
+    <img src="/images/market-dashboard/divergence.png"/>
+  </a>
+  <figcaption><em>TradingInPython - Tableau de bord des marchés - Divergence</em></figcaption>
+</figure>
 
 ### Pourquoi la peur extrême mérite une attention particulière ?
 
