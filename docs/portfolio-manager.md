@@ -119,7 +119,41 @@ Vous pouvez voir les positions clôturées avec les gains ou les pertes effectu�
 
 Cliquez sur la case à cocher {{"Position Ouvertes"|keywordi}} pour ne plus voir que les positions en cours.
 
-Lors de vore routine, vous pouvez par exemple rendre compte de la progression de votre Portefeuille et de vos différentes positions.
+Lors de votre routine, vous pouvez par exemple rendre compte de la progression de votre Portefeuille et de vos différentes positions.
+
+### Positions ouvertes et rompu
+
+Versions > v2.3.0
+
+Un rompu, c'est la fraction d'action qui ne forme pas un titre entier lors d'une opération comme l'attribution gratuite : avec 1 action et une parité de 1 pour 10, cela vous donne droit à 0,1 action, que le courtier ne peut pas vous livrer et vous régler en espèces.
+
+Des rompus peuvent donc apparaitre lors d'un {{"Split"|g_link}}, lorsqu'il vous est attribué une fraction d'action.
+
+Le Portefeuille vous indique les dates et les splits pour les actions que vous détenez.
+
+Il se peut donc que l'onglet des position ouvertes vous affiche des fractions d'action dans le cas où vous n'avez pas encore résolu les rompus.
+
+<figure style="text-align: center;">
+    <a href="/images/portfolio/rompus.png" class="glightbox" data-gallery="galerie" title="Portefeuille - Positions ouvertes - Rompu">
+        <img src="/images/portfolio/rompus.png" alt="Positions"/>
+    </a>
+    <figcaption><em>Portefeuille - Positions ouvertes - Rompu</em></figcaption>
+</figure>
+
+Votre broker peut donc soit vous donner des actions soit vous les régler en espèces.
+
+### Réglement d'un rompu
+
+Si vous ne souhaitez plus voir ces fractions d'actions dans vos positions ouvertes, vous résolvez le rompu en {{"ajoutant une Transaction de vente"|keyword}} à la date approximative du Split et à la valeur que devra verser votre broker :
+
+<figure style="text-align: center;">
+    <a href="/images/portfolio/rompu-reglement.png" class="glightbox" data-gallery="galerie" title="Portefeuille - Positions ouvertes - Rompu réglement">
+        <img src="/images/portfolio/rompu-reglement.png" alt="Positions"/>
+    </a>
+    <figcaption><em>Portefeuille - Positions ouvertes - Rompu réglement</em></figcaption>
+</figure>
+
+Ainsi vos performances seront plus justes.
 
 ## Vos Performances de trader
 
@@ -154,6 +188,21 @@ Un rapport complet sur votre portefeuille d'actions récapitule les statistiques
     </a>
     <figcaption><em>Portefeuille - Onglet Rapport</em></figcaption>
 </figure>
+
+## Portefeuille virtuel compte de démonstration
+
+Le Gestionnaire de portefeuilles n'est pas lié à un courtier : il se construit uniquement à partir des transactions que vous saisissez.
+
+Vous pouvez donc l'utiliser en mode "papier" pour enregistrer des achats et des ventes fictifs, avec la date, le prix et, si vous voulez un résultat réaliste, les frais que votre courtier aurait prélevés.
+
+L'application {{"calcule comme pour un compte réel vos positions"|keyword}}, comme pour un compte de démonstration vous obtenez votre P&L Réalisé et latent et la courbe de vos performances.
+
+C'est un excellent moyen de {{"tester une stratégie"|keywordi}} ou de vous entraîner à trader {{"sans risquer d'argent"|keyword}}.
+
+Gardez en tête que les prix saisis sont ceux que vous choisissez : un portefeuille virtuel ne tient pas compte du glissement ({{"Slipage"|g_link}}) de prix ni de la liquidité réelle, et ses résultats seront souvent plus flatteurs que ceux d'un compte réel.
+
+!!! note "Conseil pour créer votre portefeuille virtuel"
+    L'application permet de choisir ou de créer plusieurs fichiers de transactions, créez un fichier séparé pour vore portefeuille virtuel, afin de **ne surtout pas mélanger les deux**.
 
 ## Open Software
 

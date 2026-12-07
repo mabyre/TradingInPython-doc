@@ -12,7 +12,7 @@ Il ne s'agit pas de prédire le prochain mouvement du CAC 40 ou du S&P 500. Il s
 
 <figure style="text-align: center;">
   <a href="/images/market-dashboard/briefing.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Briefing">
-    <img src="/images/market-dashboard/briefing.png"/>
+    <img src="/images/market-dashboard/briefing.png" alt="TradingInPython - Tableau de bord des marchés - Briefing"/>
   </a>
   <figcaption><em>TradingInPython - Tableau de bord des marchés - Briefing</em></figcaption>
 </figure>
@@ -38,7 +38,7 @@ Une distinction importante : le leadership et les catalyseurs ne modifient pas d
 
 <figure style="text-align: center;">
   <a href="/images/market-dashboard/briefing-synthese.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Briefing la synthèse">
-    <img src="/images/market-dashboard/briefing-synthese.png"/>
+    <img src="/images/market-dashboard/briefing-synthese.png" alt="Briefing la synthèse"/>
   </a>
   <figcaption><em>TradingInPython - Tableau de bord des marchés - Briefing la synthèse</em></figcaption>
 </figure>
@@ -658,7 +658,7 @@ On peut résumer l'ensemble de la logique de la manière suivante :
 
 <figure style="text-align: center;">
   <a href="/images/market-dashboard/regime-décisionnel.png" class="glightbox" data-gallery="galerie" title="TradingInPython - Tableau de bord des marchés - Briefing">
-    <img src="/images/market-dashboard/regime-décisionnel.png"/>
+    <img src="/images/market-dashboard/regime-décisionnel.png" alt="Briefing"/>
   </a>
   <figcaption><em>TradingInPython - Tableau de bord des marchés - Briefing</em></figcaption>
 </figure>
