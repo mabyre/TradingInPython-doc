@@ -23,6 +23,8 @@ Fonctionne :
 
 ## Admonitions
 
+To look at more :
+
 - <a href="https://squidfunk.github.io/mkdocs-material/reference/admonitions/#supported-types" target="_blank">mkdocs-material/reference/admonitions/#supported-types</a>
 
 !!! note
@@ -48,6 +50,7 @@ Fonctionne :
 
 ???+ warning
     Ceci est une note rétractable
+    Adding a + after the ??? token renders the block expanded
 
 ```
 ???+ warning
