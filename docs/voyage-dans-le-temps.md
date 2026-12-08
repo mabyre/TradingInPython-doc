@@ -144,6 +144,10 @@ Cliquez sur le bouton {{ "Graphique" | keywordi }}  :
 
 Le graphique s'affiche alors depuis la date sélectionnée.
 
+!!! note "Version > 2.3.0 - Tracé le graphique"
+    Une fois les dates sélectionnées, en tapant sur la touche <kbd>Return</kbd> ou la touche <kbd>Enter</kbd> vous obtenez le tracé du graphique.
+    Ce qui vous permet de tracer rapidement le graphe du cours pour des horizons de temps différents.
+
 ### Sélectionnez deux dates
 
 Pour seletionner une plage de temps, vous pouvez "setter" les deux dates de votre voyage dans le temps par l'interface graphique, de la façon suivante :
