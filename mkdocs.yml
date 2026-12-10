@@ -45,10 +45,6 @@ nav:
   - Récupération des données: recuperation-des-data.md
   - Voyager dans le temps: voyage-dans-le-temps.md
   - Importer des actions à trader: gestion-liste-actions.md
-  - Tableau de bord des marchés:
-      - Introduction: market-dashboard/introduction.md
-      - Briefing du matin: market-dashboard/briefing.md
-      - Rotation sectorielle: market-dashboard/rotation-sectorielle.md
   - Stratégies de Trading:
       - Vue d'ensemble: strategies/index.md
       - Ichimoku & Deep Learning: strategies/ichimoku-kinko-hyo.md
@@ -78,6 +74,10 @@ nav:
   - Interpréteur de Scripts Python:
       - Comment utiliser l'interpréteur de scripts: script-interpreter/interface.md
       - Scripts d'analyse financière: script-interpreter/financial-analysis-scripts.md
+  - Tableau de bord des marchés:
+      - Introduction: market-dashboard/introduction.md
+      - Briefing du matin: market-dashboard/briefing.md
+      - Rotation sectorielle: market-dashboard/rotation-sectorielle.md
   - Backtesting: back-testing.md
   - Dessiner sur les Graphes:
       - Naviguer dans le graphique: draw-on-charts/navigate-on-charts.md
